@@ -1,5 +1,5 @@
 """Policy pages: privacy, terms, trademark notice, editorial policy, accessibility."""
-from common import NAME, SITE, esc
+from common import NAME, SITE, esc, operator_sentence
 from pages import info_page
 
 EMAIL = esc(SITE["contactEmail"])
@@ -31,10 +31,10 @@ def render_privacy() -> str:
 <h2>Your rights</h2>
 <p>Depending on where you live, laws such as the CCPA or the EU/UK GDPR may give you the right to see, correct or delete information we hold about you. Email {mail} to ask.</p>
 <h2>Who runs this site</h2>
-<p>{n} is an independent, online-only project. Send any privacy request, including formal requests under the laws above, to {mail}.</p>
+<p>{operator} {n} is an independent, online-only project. Send any privacy request, including formal requests under the laws above, to {mail}.</p>
 <h2>Changes</h2>
 <p>If this policy changes, we&rsquo;ll update this page and its effective date.</p>
-""".format(n=N, mail=_mail())
+""".format(n=N, mail=_mail(), operator=operator_sentence())
     return info_page(path="/privacy/", eyebrow="Legal", h1="Privacy Policy", prose=prose,
                      title="Privacy Policy | {}".format(NAME),
                      description="What {} collects (very little), how it's used, and what we never collect.".format(NAME))
@@ -45,7 +45,7 @@ def render_terms() -> str:
 <p><strong>Effective November 3, 2026</strong></p>
 <p>These terms cover your use of {domain} (&ldquo;the site&rdquo;). By using the site you agree to them; if you don&rsquo;t, please don&rsquo;t use it.</p>
 <h2>What {n} is</h2>
-<p>An independent, informational directory of customer service contact details &mdash; phone numbers, chat links and support hours &mdash; taken from each company&rsquo;s own website. <strong>{n} is not affiliated with, endorsed by or sponsored by any company on the site</strong>, or their subsidiaries or affiliates.</p>
+{operator_p}<p>An independent, informational directory of customer service contact details &mdash; phone numbers, chat links and support hours &mdash; taken from each company&rsquo;s own website. <strong>{n} is not affiliated with, endorsed by or sponsored by any company on the site</strong>, or their subsidiaries or affiliates.</p>
 <h2>For information only</h2>
 <p>The site is general information. It doesn&rsquo;t replace contacting a company through its own channels, and it isn&rsquo;t legal, financial or other professional advice.</p>
 <h2>Accuracy</h2>
@@ -76,7 +76,8 @@ def render_terms() -> str:
 <p>We may update these terms. If you keep using the site after a change, you accept the new terms. We&rsquo;ll update the effective date whenever we do.</p>
 <h2>Questions</h2>
 <p>Email {mail}.</p>
-""".format(n=N, domain=esc(SITE["domain"]), mail=_mail())
+""".format(n=N, domain=esc(SITE["domain"]), mail=_mail(),
+           operator_p="<p>{}</p>\n".format(operator_sentence()) if operator_sentence() else "")
     return info_page(path="/terms/", eyebrow="Legal", h1="Terms of Service", prose=prose,
                      title="Terms of Service | {}".format(NAME),
                      description="The terms for using {}'s independent customer service finder.".format(NAME))

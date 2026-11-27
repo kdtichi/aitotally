@@ -1,7 +1,7 @@
 """Home, category, and site-information pages for AI Totally."""
 import json
 
-from common import (BRANDS, CATEGORIES, NAME, SITE, brand_by_slug, brands_in, esc, initial_mark,
+from common import (operator_sentence, BRANDS, CATEGORIES, NAME, SITE, brand_by_slug, brands_in, esc, initial_mark,
                     page_updated)
 from components import qa_details
 from research_stats import research_stats
@@ -230,8 +230,8 @@ def render_about() -> str:
 <h2>Keeping things accurate</h2>
 <p>Each company page shows when we last checked it and which official page we used. Companies change numbers and hours without warning, so if something looks off, <a href="/contact/">tell us</a> and we&rsquo;ll check it again. The full standard is in our <a href="/editorial-policy/">editorial policy</a>.</p>
 <h2>Who&rsquo;s behind it</h2>
-<p>{name} is an independent, online-only project &mdash; there&rsquo;s no call center or office to visit. The best way to reach us is by email at <a href="mailto:{email}">{email}</a>.</p>
-""".format(name=esc(NAME), email=esc(SITE["contactEmail"]))
+<p>{operator} {name} is an independent, online-only project &mdash; there&rsquo;s no call center or office to visit. The best way to reach us is by email at <a href="mailto:{email}">{email}</a>.</p>
+""".format(name=esc(NAME), email=esc(SITE["contactEmail"]), operator=operator_sentence())
     return info_page(path="/about/", eyebrow="About", h1="Real contact details, nothing in between.",
                      title="About {} | Independent Customer Service Finder".format(NAME),
                      description="Why {} exists, what it does and doesn't do, and how its customer service listings stay accurate.".format(NAME),
@@ -247,8 +247,10 @@ def render_contact() -> str:
 <div class="contact-card"><h2>Missing a company?</h2>
   <p>Send us the name and we&rsquo;ll look at adding a verified listing.</p>
   <a href="mailto:{email}">{email}</a></div>
-<p style="margin-top:24px;">Please don&rsquo;t send us account numbers, passwords or card details. We&rsquo;re independent, so we can&rsquo;t look up or change anything with the companies we list &mdash; for that, use the official contact option on the company&rsquo;s page.</p>
-""".format(email=email)
+{operator_card}<p style="margin-top:24px;">Please don&rsquo;t send us account numbers, passwords or card details. We&rsquo;re independent, so we can&rsquo;t look up or change anything with the companies we list &mdash; for that, use the official contact option on the company&rsquo;s page.</p>
+""".format(email=email, operator_card=(
+        '<div class="contact-card"><h2>Who runs AI Totally</h2><p style="margin:0;">{}</p></div>'.format(operator_sentence())
+        if operator_sentence() else ""))
     return info_page(path="/contact/", eyebrow="Contact", h1="Talk to us", page_type="ContactPage",
                      title="Contact {}".format(NAME),
                      description="Report an out-of-date listing, ask us to add a company, or get in touch with {}.".format(NAME),

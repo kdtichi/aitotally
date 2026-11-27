@@ -148,5 +148,11 @@ def human_date(iso: str) -> str:
     return "{} {}, {}".format(months[int(month) - 1], int(day), year)
 
 
+def operator_sentence() -> str:
+    """'AI Totally is operated by X.' when an operator is configured, else ''."""
+    name = SITE.get("operatorName", "").strip()
+    return "{} is operated by {}.".format(esc(NAME), esc(name)) if name else ""
+
+
 def page_updated(path: str) -> str:
     return PAGES_UPDATED.get(path, SITE["launchDate"])

@@ -210,6 +210,22 @@ class UsTargetingTests(unittest.TestCase):
         self.assertEqual(len(brand_page.faq_items(zelle)), len(brand_page.brand_faq_ids(zelle)))
 
 
+class OperatorTests(unittest.TestCase):
+    def test_operator_sentence_blank_when_unset(self):
+        from unittest import mock
+        with mock.patch.dict(common.SITE, {"operatorName": ""}):
+            self.assertEqual(common.operator_sentence(), "")
+
+    def test_operator_sentence_and_schema_when_set(self):
+        from unittest import mock
+        import schema
+        with mock.patch.dict(common.SITE, {"operatorName": "Example Media LLC", "operatorType": "organization"}):
+            self.assertEqual(common.operator_sentence(), "AI Totally is operated by Example Media LLC.")
+            self.assertEqual(schema.org_node()["legalName"], "Example Media LLC")
+        with mock.patch.dict(common.SITE, {"operatorName": "Jane Doe", "operatorType": "person"}):
+            self.assertEqual(schema.org_node()["founder"]["name"], "Jane Doe")
+
+
 class CategorySummaryTests(unittest.TestCase):
     def test_all_with_phone(self):
         import pages
@@ -262,6 +278,16 @@ class BuiltSiteTests(unittest.TestCase):
     def test_google_verification_meta_on_home_page(self):
         token = common.SITE["googleSiteVerification"]
         self.assertIn('<meta name="google-site-verification" content="{}">'.format(token), read_dist("index.html"))
+
+    def test_brand_pages_are_framed_as_independent_guides(self):
+        html = read_dist("brand/delta/index.html")
+        self.assertIn("<h1>How to contact Delta Air Lines customer service</h1>", html)
+        self.assertIn("Independent guide, not affiliated with Delta Air Lines", html)
+        self.assertIn("<title>How to Contact Delta Air Lines Customer Service", html)
+
+    def test_no_empty_paragraphs(self):
+        for rel in ("terms/index.html", "about/index.html", "privacy/index.html", "contact/index.html"):
+            self.assertNotIn("<p></p>", read_dist(rel), rel)
 
     def test_faq_schema_urls_point_at_on_page_anchors(self):
         html = read_dist("brand/delta/index.html")

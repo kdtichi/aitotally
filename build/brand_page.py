@@ -233,14 +233,14 @@ def scam_box(b: dict) -> str:
 def title_and_description(b: dict) -> tuple:
     has_phone, has_chat = bool(b.get("phone")), b.get("chatType") == "chat"
     if has_phone and has_chat:
-        suffix, chan = "Phone Number, Chat & Hours", "phone number, chat and hours"
+        suffix, chan = "Phone, Chat & Hours", "phone number, chat and hours"
     elif has_phone:
         suffix, chan = "Phone Number & Hours", "phone number and hours"
     elif has_chat:
-        suffix, chan = "No Phone? How to Reach Them", "official chat (no public phone line)"
+        suffix, chan = "No Phone Line, Chat Instead", "official chat (no public phone line)"
     else:
-        suffix, chan = "No Phone? How to Get Help", "official help channel (no public phone line)"
-    title = "{} Customer Service: {} | {}".format(b["name"], suffix, NAME)
+        suffix, chan = "No Phone Line, Get Help Online", "official help channel (no public phone line)"
+    title = "How to Contact {} Customer Service: {} | {}".format(b["name"], suffix, NAME)
     desc = "How to contact {name} in the U.S.: the {chan}, checked against {name}'s own website on {date}. Independent guide, not run by {name}.".format(
         name=b["name"], chan=chan, date=human_date(b["verifiedDate"]))
     return title, desc
@@ -273,7 +273,7 @@ def render_brand(b: dict, copy_date: str) -> str:
             "@type": "OpeningHoursSpecification",
             "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
             "opens": "00:00", "closes": "23:59"}
-    page = webpage_node(path, "{} customer service".format(b["name"]), description, updated, speakable=True, extra={
+    page = webpage_node(path, "How to contact {} customer service".format(b["name"]), description, updated, speakable=True, extra={
         "lastReviewed": b["verifiedDate"],
         "reviewedBy": {"@id": BASE_URL + "/#organization"},
         "citation": b["sourceUrl"],
@@ -289,8 +289,8 @@ def render_brand(b: dict, copy_date: str) -> str:
   <div class="brand-hero__top">
     <span class="brand-hero__mark" aria-hidden="true">{mark}</span>
     <div>
-      <h1>{name} customer service</h1>
-      <p class="cat-label">{cat_label} &middot; Contact details checked {verified_h}</p>
+      <h1>How to contact {name} customer service</h1>
+      <p class="cat-label"><strong class="indie-line">Independent guide, not affiliated with {name}</strong> &middot; {cat_label} &middot; Contact details checked {verified_h}</p>
     </div>
   </div>
   <div class="quick-answer">

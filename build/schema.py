@@ -10,6 +10,16 @@ WEBSITE_ID = BASE_URL + "/#website"
 
 
 def org_node() -> dict:
+    node = _org_base()
+    name = SITE.get("operatorName", "").strip()
+    if name and SITE.get("operatorType") == "person":
+        node["founder"] = {"@type": "Person", "name": name}
+    elif name:
+        node["legalName"] = name
+    return node
+
+
+def _org_base() -> dict:
     return {
         "@type": "Organization",
         "@id": ORG_ID,
