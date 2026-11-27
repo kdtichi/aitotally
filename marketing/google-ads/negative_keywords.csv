@@ -1,4 +1,73 @@
 Campaign,Ad group,Keyword,Criterion Type
+AIT - P0 - Non-brand,,jobs,Negative Phrase
+AIT - P0 - Non-brand,,job,Negative Phrase
+AIT - P0 - Non-brand,,careers,Negative Phrase
+AIT - P0 - Non-brand,,career,Negative Phrase
+AIT - P0 - Non-brand,,hiring,Negative Phrase
+AIT - P0 - Non-brand,,salary,Negative Phrase
+AIT - P0 - Non-brand,,employment,Negative Phrase
+AIT - P0 - Non-brand,,internship,Negative Phrase
+AIT - P0 - Non-brand,,stock,Negative Phrase
+AIT - P0 - Non-brand,,shares,Negative Phrase
+AIT - P0 - Non-brand,,investor,Negative Phrase
+AIT - P0 - Non-brand,,earnings,Negative Phrase
+AIT - P0 - Non-brand,,login,Negative Phrase
+AIT - P0 - Non-brand,,log in,Negative Phrase
+AIT - P0 - Non-brand,,sign in,Negative Phrase
+AIT - P0 - Non-brand,,password,Negative Phrase
+AIT - P0 - Non-brand,,username,Negative Phrase
+AIT - P0 - Non-brand,,hacked,Negative Phrase
+AIT - P0 - Non-brand,,hack,Negative Phrase
+AIT - P0 - Non-brand,,recover account,Negative Phrase
+AIT - P0 - Non-brand,,account recovery,Negative Phrase
+AIT - P0 - Non-brand,,unlock,Negative Phrase
+AIT - P0 - Non-brand,,lawsuit,Negative Phrase
+AIT - P0 - Non-brand,,settlement,Negative Phrase
+AIT - P0 - Non-brand,,attorney,Negative Phrase
+AIT - P0 - Non-brand,,lawyer,Negative Phrase
+AIT - P0 - Non-brand,,class action,Negative Phrase
+AIT - P0 - Non-brand,,near me,Negative Phrase
+AIT - P0 - Non-brand,,headquarters,Negative Phrase
+AIT - P0 - Non-brand,,corporate office,Negative Phrase
+AIT - P0 - Non-brand,,ceo,Negative Phrase
+AIT - P0 - Non-brand,,fax,Negative Phrase
+AIT - P0 - Non-brand,,tracking,Negative Phrase
+AIT - P0 - Non-brand,,track package,Negative Phrase
+AIT - P0 - Non-brand,,track my package,Negative Phrase
+AIT - P0 - Non-brand,,quote,Negative Phrase
+AIT - P0 - Non-brand,,quotes,Negative Phrase
+AIT - P0 - Non-brand,,cheap,Negative Phrase
+AIT - P0 - Non-brand,,discount,Negative Phrase
+AIT - P0 - Non-brand,,coupon,Negative Phrase
+AIT - P0 - Non-brand,,promo code,Negative Phrase
+AIT - P0 - Non-brand,,free,Negative Phrase
+AIT - P0 - Non-brand,,app download,Negative Phrase
+AIT - P0 - Non-brand,,apk,Negative Phrase
+AIT - P0 - Non-brand,,arena,Negative Phrase
+AIT - P0 - Non-brand,,stadium,Negative Phrase
+AIT - P0 - Non-brand,,mascot,Negative Phrase
+AIT - P0 - Non-brand,,commercial,Negative Phrase
+AIT - P0 - Non-brand,,actor,Negative Phrase
+AIT - P0 - Non-brand,,actress,Negative Phrase
+AIT - P0 - Non-brand,,song,Negative Phrase
+AIT - P0 - Non-brand,,lyrics,Negative Phrase
+AIT - P0 - Non-brand,,jake from state farm,Negative Phrase
+AIT - P0 - Non-brand,,flo,Negative Phrase
+AIT - P0 - Non-brand,,gecko,Negative Phrase
+AIT - P0 - Non-brand,,progressive lens,Negative Phrase
+AIT - P0 - Non-brand,,progressive lenses,Negative Phrase
+AIT - P0 - Non-brand,,progressive glasses,Negative Phrase
+AIT - P0 - Non-brand,,progressive tax,Negative Phrase
+AIT - P0 - Non-brand,,progressive party,Negative Phrase
+AIT - P0 - Non-brand,,progressive era,Negative Phrase
+AIT - P0 - Non-brand,,ups battery,Negative Phrase
+AIT - P0 - Non-brand,,ups power,Negative Phrase
+AIT - P0 - Non-brand,,power supply,Negative Phrase
+AIT - P0 - Non-brand,,uninterruptible,Negative Phrase
+AIT - P0 - Non-brand,,ups and downs,Negative Phrase
+AIT - P0 - Non-brand,,stock price,Negative Phrase
+AIT - P0 - Non-brand,,reddit,Negative Phrase
+AIT - P0 - Non-brand,,wiki,Negative Phrase
 AIT - P1 - Insurance & Shipping,,jobs,Negative Phrase
 AIT - P1 - Insurance & Shipping,,job,Negative Phrase
 AIT - P1 - Insurance & Shipping,,careers,Negative Phrase

@@ -20,6 +20,25 @@ UTM = "utm_source=google&utm_medium=cpc&utm_campaign={campaign}&utm_content={slu
 # Phase 1 = low-risk verticals with a real published phone number and no
 # account-recovery or tech-support scam pattern. Later phases only after the
 # previous phase has run two weeks with zero policy issues.
+# Phase 0 = non-brand: no company names in keywords or ads. Lowest trademark
+# and "looks affiliated" risk, so it is the first thing to run after approval.
+NONBRAND = {
+    "Find customer service numbers": ("/", [
+        ("customer service phone number directory", "Exact"), ("find customer service number", "Exact"),
+        ("how to find a company's customer service number", "Exact"), ("customer service numbers list", "Exact"),
+        ("customer service phone number directory", "Phrase"),
+    ]),
+    "Spot fake support numbers": ("/how-it-works/", [
+        ("fake customer service number", "Exact"), ("is this customer service number real", "Exact"),
+        ("how to spot a fake customer service number", "Exact"), ("customer service phone scam", "Phrase"),
+    ]),
+    "Companies with no phone support": ("/research/companies-without-phone-support/", [
+        ("companies with no customer service number", "Exact"), ("companies without phone support", "Exact"),
+        ("no customer service phone number", "Phrase"),
+    ]),
+}
+NONBRAND_CAMPAIGN = "AIT - P0 - Non-brand"
+
 PHASES = {
     "AIT - P1 - Insurance & Shipping": {
         "geico": "geico", "state-farm": "state farm", "allstate": "allstate", "progressive": "progressive",
@@ -79,8 +98,8 @@ CALLOUTS = ["Independent Directory", "Source-Linked Listings", "Free to Use", "N
 CAMPAIGN_SETTINGS = {"Campaign Type": "Search", "Networks": "Google search", "Budget type": "Daily",
                      "Bid Strategy Type": "Maximize clicks", "Maximum CPC bid limit": "1.50",
                      "Languages": "en", "Location": "United States", "Campaign Status": "Paused"}
-CAMPAIGN_CODES = {"AIT - P1 - Insurance & Shipping": "p1-insurance-shipping", "AIT - P2 - Airlines & Retail": "p2-airlines-retail"}
-BUDGETS = {"AIT - P1 - Insurance & Shipping": "15.00", "AIT - P2 - Airlines & Retail": "15.00"}
+CAMPAIGN_CODES = {"AIT - P0 - Non-brand": "p0-nonbrand", "AIT - P1 - Insurance & Shipping": "p1-insurance-shipping", "AIT - P2 - Airlines & Retail": "p2-airlines-retail"}
+BUDGETS = {"AIT - P0 - Non-brand": "10.00", "AIT - P1 - Insurance & Shipping": "15.00", "AIT - P2 - Airlines & Retail": "15.00"}
 
 
 def load_brands() -> dict:
@@ -100,6 +119,31 @@ def check_copy() -> None:
     assert len(HEADLINES) == 15 and len(DESCRIPTIONS) == 4
 
 
+def ad_row(campaign: str, group: str, url: str) -> list:
+    ad = [campaign, group, "Responsive search ad"]
+    for text, pin in HEADLINES:
+        ad += [text, pin]
+    for text, pin in DESCRIPTIONS:
+        ad += [text, pin]
+    return ad + [PATH1, PATH2, url, "Paused"]
+
+
+def add_assets(campaign: str, neg_rows: list, sl_rows: list, co_rows: list) -> None:
+    neg_rows += [[campaign, "", n.strip(), "Negative Phrase"] for n in NEGATIVES if n.strip()]
+    sl_rows += [[campaign, t, d1, d2, BASE + path] for t, d1, d2, path in SITELINKS]
+    co_rows += [[campaign, c] for c in CALLOUTS]
+
+
+def add_nonbrand(kw_rows, ad_rows, camp_rows, neg_rows, sl_rows, co_rows) -> None:
+    campaign = NONBRAND_CAMPAIGN
+    camp_rows.append([campaign, BUDGETS[campaign]] + list(CAMPAIGN_SETTINGS.values()))
+    for group, (path, keywords) in NONBRAND.items():
+        url = BASE + path + "?" + UTM.format(campaign=CAMPAIGN_CODES[campaign], slug=group.lower().replace(" ", "-"))
+        kw_rows += [[campaign, group, k, m, "", url, "Paused"] for k, m in keywords]
+        ad_rows.append(ad_row(campaign, group, url))
+    add_assets(campaign, neg_rows, sl_rows, co_rows)
+
+
 def write(name: str, header: list, rows: list) -> None:
     with open(os.path.join(HERE, name), "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
@@ -112,6 +156,7 @@ def main() -> None:
     check_copy()
     brands = load_brands()
     kw_rows, ad_rows, camp_rows, neg_rows, sl_rows, co_rows = [], [], [], [], [], []
+    add_nonbrand(kw_rows, ad_rows, camp_rows, neg_rows, sl_rows, co_rows)
     for campaign, groups in PHASES.items():
         camp_rows.append([campaign, BUDGETS[campaign]] + list(CAMPAIGN_SETTINGS.values()))
         slug_campaign = CAMPAIGN_CODES[campaign]

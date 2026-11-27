@@ -4,8 +4,8 @@ Import-ready files for Google Ads Editor. **Everything is set to Paused.** Do no
 
 | File | What it holds |
 |---|---|
-| `campaigns.csv` | Two Search campaigns (Phase 1, Phase 2): US only, English, Google Search only, Maximize clicks with a $1.50 max CPC cap, $15/day each |
-| `keywords.csv` | 7 phrase/exact keywords per company, landing on that company's AI Totally page |
+| `campaigns.csv` | Three Search campaigns: Phase 0 (no company names, $10/day), Phase 1 and Phase 2 ($15/day each). US only, English, Google Search only, Maximize clicks with a $1.50 max CPC cap |
+| `keywords.csv` | Phase 0: 12 non-brand keywords (finding numbers, spotting fakes, companies with no phone line). Phases 1–2: 7 phrase/exact keywords per company, landing on that company's page |
 | `ads.csv` | One responsive search ad per ad group; the independence headline and description are pinned so every impression shows them |
 | `negative_keywords.csv` | Campaign-level negative phrases (jobs, login/hacked, lawsuits, quotes, unrelated meanings) |
 | `sitelinks.csv`, `callouts.csv` | Campaign assets. No call assets, ever |
@@ -21,6 +21,10 @@ The script refuses ad copy containing "call", "official", "helpline", "hotline",
 ## Import
 
 Google Ads Editor → **Account → Import → From file**, one file at a time in this order: campaigns, keywords, ads, negative keywords, sitelinks, callouts. Check Editor's column mapping on the first import (Editor names columns slightly differently between versions), then **Post**. Everything arrives paused.
+
+## Launch order
+
+Phase 0 first. Move to the next phase only after two weeks with zero policy issues.
 
 ## Rules that must not be broken
 
