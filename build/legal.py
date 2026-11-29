@@ -15,9 +15,9 @@ def render_privacy() -> str:
 <p><strong>Effective November 3, 2026</strong></p>
 <p>{n} is an independent directory of customer service contact details that companies publish themselves. We collect very little, and this page explains exactly what and why.</p>
 <h2>What we collect</h2>
-<p><strong>Emails you send us.</strong> If you write to {mail} &mdash; to flag a wrong listing, suggest a company or ask something &mdash; we get your email address and whatever you put in the message. We use it only to reply and to check or fix the listing you mentioned.</p>
+<p><strong>Emails you send us.</strong> If you write to {mail} to flag a wrong listing, suggest a company or ask a question, we get your email address and whatever you put in the message. We use it only to reply and to check or fix the listing you mentioned.</p>
 <p><strong>Standard server logs.</strong> Our hosting provider automatically records basic technical details for each visit, such as IP address, browser type, the page requested and the time. We use these to keep the site secure and to understand overall traffic. We don&rsquo;t use them to profile you or follow you around the web.</p>
-<p><strong>No tracking cookies.</strong> {n} sets no cookies at all &mdash; no ad cookies, no tracking cookies, no third-party analytics &mdash; which is why there&rsquo;s no cookie banner. A few pages use your browser&rsquo;s local storage for small preferences, like the font setting below; that stays on your device.</p>
+<p><strong>No tracking cookies.</strong> {n} sets no cookies at all. That means no ad cookies, no tracking cookies and no third-party analytics, which is why there&rsquo;s no cookie banner. A few pages use your browser&rsquo;s local storage for small preferences, like the font setting below; that stays on your device.</p>
 <p><strong>Fonts.</strong> We load our typefaces from Google Fonts, which means your browser contacts Google&rsquo;s servers and Google can see your IP address under <a href="https://policies.google.com/privacy" rel="nofollow noopener" target="_blank">its own privacy policy</a>. If you&rsquo;d rather it didn&rsquo;t, use &ldquo;Turn off Google Fonts&rdquo; in the footer. That stops the request entirely on your device, and the site switches to your system fonts.</p>
 <h2>Links to other sites</h2>
 <p>Company pages link to each company&rsquo;s own website, phone line or chat. Once you leave {n}, that company&rsquo;s privacy policy applies, not ours.</p>
@@ -45,7 +45,7 @@ def render_terms() -> str:
 <p><strong>Effective November 3, 2026</strong></p>
 <p>These terms cover your use of {domain} (&ldquo;the site&rdquo;). By using the site you agree to them; if you don&rsquo;t, please don&rsquo;t use it.</p>
 <h2>What {n} is</h2>
-{operator_p}<p>An independent, informational directory of customer service contact details &mdash; phone numbers, chat links and support hours &mdash; taken from each company&rsquo;s own website. <strong>{n} is not affiliated with, endorsed by or sponsored by any company on the site</strong>, or their subsidiaries or affiliates.</p>
+{operator_p}<p>An independent, informational directory of customer service contact details (phone numbers, chat links and support hours) taken from each company&rsquo;s own website. <strong>{n} is not affiliated with, endorsed by or sponsored by any company on the site</strong>, or their subsidiaries or affiliates.</p>
 <h2>For information only</h2>
 <p>The site is general information. It doesn&rsquo;t replace contacting a company through its own channels, and it isn&rsquo;t legal, financial or other professional advice.</p>
 <h2>Accuracy</h2>
@@ -53,7 +53,7 @@ def render_terms() -> str:
 <ul>
 <li>Companies change numbers, hours and channels without notice, so a listing can go out of date between checks.</li>
 <li>We can&rsquo;t guarantee that any listing is accurate, complete or current.</li>
-<li>Before relying on a listing for anything important &mdash; especially involving your account, money or personal data &mdash; confirm it on the company&rsquo;s own website.</li>
+<li>Before you rely on a listing for anything important, especially anything involving your account, money or personal data, confirm it on the company&rsquo;s own website.</li>
 </ul>
 <p>Found an error? <a href="/contact/">Let us know</a>.</p>
 <h2>Other companies&rsquo; services</h2>
@@ -71,7 +71,7 @@ def render_terms() -> str:
 <h2>No warranties</h2>
 <p>The site is provided &ldquo;as is&rdquo; and &ldquo;as available&rdquo;, without warranties of any kind, including accuracy, fitness for a particular purpose or non-infringement.</p>
 <h2>Limitation of liability</h2>
-<p>To the extent the law allows, {n} isn&rsquo;t liable for indirect, incidental, special or consequential damages, or for loss of money, data or goodwill, arising from using the site or relying on a listing &mdash; including losses from a scam you came across elsewhere.</p>
+<p>To the extent the law allows, {n} isn&rsquo;t liable for indirect, incidental, special or consequential damages, or for loss of money, data or goodwill, arising from using the site or relying on a listing, including losses from a scam you came across elsewhere.</p>
 <h2>Changes</h2>
 <p>We may update these terms. If you keep using the site after a change, you accept the new terms. We&rsquo;ll update the effective date whenever we do.</p>
 <h2>Questions</h2>
@@ -90,7 +90,7 @@ def render_trademark() -> str:
 <h2>Who owns the names</h2>
 <p>Every company, product and brand name on {n} is a trademark or registered trademark of its owner. Nothing here claims any ownership of, or rights to, those marks.</p>
 <h2>Why we mention them</h2>
-<p>We use a company&rsquo;s name only to say whose contact details a page describes &mdash; the same way a phone book or a news story names a business. It&rsquo;s factual, and it doesn&rsquo;t suggest any sponsorship or partnership.</p>
+<p>We use a company&rsquo;s name only to say whose contact details a page describes, the same way a phone book or a news story names a business. It&rsquo;s factual, and it doesn&rsquo;t suggest any sponsorship or partnership.</p>
 <p>We don&rsquo;t use company logos or branding. Every listing appears in {n}&rsquo;s own design, so nothing here could be mistaken for a company&rsquo;s own website.</p>
 <h2>For rights holders</h2>
 <p>If you represent a listed company and have concerns about how your name is used, email {mail}. We&rsquo;ll respond promptly and are happy to correct, change or remove a listing at your request.</p>
@@ -105,13 +105,13 @@ def render_editorial_policy() -> str:
 <p><strong>Effective November 3, 2026</strong></p>
 <p>This is the standard every listing on {n} has to meet, written down in one place.</p>
 <h2>Where facts come from</h2>
-<p>Every phone number, chat link and set of support hours is checked on the company&rsquo;s own website &mdash; its help center, contact page or a support article. We don&rsquo;t use forums, review sites, other directories or ads as a source, even when they&rsquo;d be quicker.</p>
+<p>Every phone number, chat link and set of support hours is checked on the company&rsquo;s own website: its help center, contact page or a support article. We don&rsquo;t use forums, review sites, other directories or ads as a source, even when they&rsquo;d be quicker.</p>
 <h2>When we can&rsquo;t confirm something</h2>
 <p>Sometimes an official page is blocked, unavailable or contradicts itself. When that happens, we either say so on the listing or leave the company out until we can confirm it. We never fill a gap with a guess.</p>
 <h2>Companies with no phone line</h2>
-<p>Plenty of companies don&rsquo;t publish a phone number. We say that outright, rather than borrowing a number from somewhere else &mdash; that kind of substitution is exactly how many support scams start.</p>
+<p>Plenty of companies don&rsquo;t publish a phone number. We say that outright, rather than borrowing a number from somewhere else. Swapping in a number like that is how many support scams start.</p>
 <h2>Dates</h2>
-<p>Each company page shows the date its details were last checked. That date only moves when we actually recheck the source &mdash; never just to make a page look fresh, on the page or in our sitemap.</p>
+<p>Each company page shows the date its details were last checked. That date only moves when we actually recheck the source. We never change it just to make a page look fresh, on the page or in our sitemap.</p>
 <h2>Tips and guidance</h2>
 <p>The &ldquo;what to try first&rdquo; tips on each company page are practical general advice written by {n}. They are not the company&rsquo;s official policy, and we label them that way.</p>
 <h2>No look-alikes</h2>
@@ -136,13 +136,13 @@ def render_accessibility() -> str:
 <ul>
 <li>Semantic HTML with a logical heading order on every page</li>
 <li>Text contrast of at least 4.5:1</li>
-<li>Clear keyboard focus everywhere &mdash; nothing needs a mouse</li>
+<li>Clear keyboard focus everywhere, so nothing needs a mouse</li>
 <li>A keyboard-friendly search with proper ARIA roles</li>
 <li>Big tap-to-call numbers, sized for one-handed phone use</li>
 <li>A layout that works from small phones to wide screens</li>
 </ul>
 <h2>Still improving</h2>
-<p>We test new pages as we add them. If you hit a barrier &mdash; a missing label, a focus trap, hard-to-read text &mdash; please tell us. It&rsquo;s a bug we want to fix.</p>
+<p>We test new pages as we add them. If you run into a barrier, like a missing label, a focus trap or hard-to-read text, please tell us. It&rsquo;s a bug we want to fix.</p>
 <h2>Report a problem</h2>
 <p>Email {mail} with the page address and what happened. We aim to reply within a few business days.</p>
 """.format(n=N, mail=_mail())

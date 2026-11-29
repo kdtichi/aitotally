@@ -1,7 +1,7 @@
 """Brand pages: one per company, built answer-first for search and AI engines.
 
 Structure: a quotable quick answer, the verified contact panel, issue tips,
-a key-facts table, and an FAQ — each backed by FAQPage/WebPage/Organization
+a key-facts table, and an FAQ, each backed by FAQPage/WebPage/Organization
 schema that states the same facts as the visible page."""
 from common import (BASE_URL, CATEGORIES, NAME, brands_in, esc, human_date, initial_mark,
                     official_root, schema_phone, tel_href, is_toll_free)
@@ -128,8 +128,8 @@ def faq_items(b: dict) -> list:
 def no_phone_verdict(b: dict) -> str:
     name = esc(b["name"])
     if b.get("supportVia"):
-        return "There isn&rsquo;t one &mdash; support for {} runs through {}.".format(name, esc(b["supportVia"]))
-    return "There isn&rsquo;t one &mdash; {} handles support through its {}.".format(name, channel_noun(b))
+        return "There isn&rsquo;t one. Support for {} runs through {}.".format(name, esc(b["supportVia"]))
+    return "There isn&rsquo;t one. {} handles support through its {}.".format(name, channel_noun(b))
 
 
 def phone_field(b: dict) -> str:
@@ -146,8 +146,8 @@ def phone_field(b: dict) -> str:
     return """<div class="contact-field">
   <label>Phone number {name} publishes</label>
   <p class="no-phone-verdict">{verdict}</p>
-  <p class="stat-sub">{alt} If you&rsquo;ve seen a &ldquo;{name} support number&rdquo; somewhere else, treat it as unconfirmed &mdash; it could be a scam.</p>
-  <p class="stat-sub" style="margin-top:8px;"><a href="/research/companies-without-phone-support/">{name} is one of many big companies with no phone line &mdash; see the data &rarr;</a></p>
+  <p class="stat-sub">{alt} If you&rsquo;ve seen a number claiming to be {name} support somewhere else, treat it as unconfirmed. It could be a scam.</p>
+  <p class="stat-sub" style="margin-top:8px;"><a href="/research/companies-without-phone-support/">See how many big companies have no phone line &rarr;</a></p>
 </div>""".format(name=name, alt=alt, verdict=no_phone_verdict(b))
 
 
@@ -174,7 +174,7 @@ def key_facts(b: dict) -> str:
             ("Category", esc(CATEGORIES[b["category"]]["label"]))]
     if b.get("phone"):
         rows.append(("Main phone line", '<a href="{}">{}</a> ({})'.format(tel_href(b["phone"]), esc(b["phone"]), esc(line_label(b)))))
-        rows.append(("Toll-free in the U.S.?", "Yes" if is_toll_free(b["phone"]) else "No &mdash; standard call rates may apply"))
+        rows.append(("Toll-free in the U.S.?", "Yes" if is_toll_free(b["phone"]) else "No. Standard call rates may apply"))
         if b.get("phoneNote"):
             rows.append(("Other numbers &amp; notes", esc(b["phoneNote"])))
     else:
@@ -212,8 +212,8 @@ def scam_box(b: dict) -> str:
                (False, True): "Before you start a chat"}.get((has_phone, has_chat), "Before you reach out")
     note = esc(b["scamWarningNote"]) if b.get("scamWarningNote") else (
         "Real {name} support won&rsquo;t ask you to read out a password or a one-time code, pay with gift cards, "
-        "or install remote-access software. If anyone claiming to be {name} asks for any of that, stop there &mdash; "
-        "it isn&rsquo;t them.".format(name=name))
+        "or install remote-access software. If someone claiming to be {name} asks for any of that, stop. "
+        "It isn&rsquo;t them.".format(name=name))
     return """<div class="scam-box">
     <span class="scam-box__icon" aria-hidden="true">!</span>
     <div>
@@ -316,7 +316,7 @@ def render_brand(b: dict, copy_date: str) -> str:
   {scam_box}
 
   <div class="issues-section">
-    <h2 class="label-heading">What people contact {name} about &mdash; and what to try first</h2>
+    <h2 class="label-heading">What people contact {name} about, and what to try first</h2>
     <p class="stat-sub" style="margin-bottom:16px;">General tips, not {poss} official policy.</p>
     <div class="faq-list">{issues}</div>
   </div>

@@ -120,7 +120,7 @@ def layout(*, title: str, description: str, path: str, body: str, json_ld: str =
   </div>
 </header>
 <div class="indie-ribbon">
-  <strong>We&rsquo;re independent</strong> &mdash; {name} isn&rsquo;t part of, paid by, or endorsed by any company you&rsquo;ll find here.
+  <strong>We&rsquo;re independent.</strong> {name} isn&rsquo;t part of, paid by or endorsed by any company you&rsquo;ll find here.
 </div>
 <main id="main">
 {body}

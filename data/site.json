@@ -10,7 +10,7 @@
     "operatorType": "organization",
     "sameAs": [],
     "launchDate": "2026-11-03",
-    "copyUpdated": "2026-11-04",
+    "copyUpdated": "2026-11-29",
     "googleSiteVerification": "FCzKFtNRqjXWCDdrp49JRVIPvd9jHsInA5ZkijaEOHQ",
     "indexNowKey": "38d8120a9f9d0857eec819ee6d9c414f",
     "featuredBrands": [
@@ -29,80 +29,80 @@
     ]
   },
   "pagesUpdated": {
-    "/": "2026-11-04",
-    "/about/": "2026-11-27",
-    "/contact/": "2026-11-27",
-    "/how-it-works/": "2026-11-03",
-    "/faq/": "2026-11-04",
-    "/privacy/": "2026-11-27",
-    "/terms/": "2026-11-27",
-    "/trademark-notice/": "2026-11-03",
-    "/editorial-policy/": "2026-11-03",
-    "/accessibility/": "2026-11-03",
-    "/research/companies-without-phone-support/": "2026-11-04"
+    "/": "2026-11-29",
+    "/about/": "2026-11-29",
+    "/contact/": "2026-11-29",
+    "/how-it-works/": "2026-11-29",
+    "/faq/": "2026-11-29",
+    "/privacy/": "2026-11-29",
+    "/terms/": "2026-11-29",
+    "/trademark-notice/": "2026-11-29",
+    "/editorial-policy/": "2026-11-29",
+    "/accessibility/": "2026-11-29",
+    "/research/companies-without-phone-support/": "2026-11-29"
   },
   "categories": {
     "retail": {
       "label": "Shopping",
-      "description": "Online stores and marketplaces — who to contact when an order is late, wrong, or needs to go back.",
-      "intro": "Almost every shopping problem is one of four things: an order that hasn't shown up, an order that showed up wrong, a return you want to start, or a charge you don't recognize. The good news is that most of these can be sorted from your order history before you ever talk to anyone — that's where cancel, return and tracking buttons live, and they move faster than an agent can. When you do need a person, the order number is the single most useful thing to have in front of you. Big retailers increasingly hide their phone line behind a sign-in so they can see your order before they connect you; that's normal, not a sign something is off. What is a red flag is any \"support\" number that only appears in an ad or a random website, so stick to the channel listed for each store below."
+      "description": "Online stores and marketplaces. Who to contact when an order is late, wrong, or needs to go back.",
+      "intro": "Most shopping problems come down to four things: an order that hasn't arrived, an order that arrived wrong, a return you want to start, or a charge you don't recognize. You can usually sort these out from your order history without talking to anyone. That's where the cancel, return and tracking buttons are, and they're faster than waiting for an agent. If you do need a person, have your order number in front of you. It's the most useful thing you can give them. Some big retailers only show their phone line after you sign in, so they can see your order before they connect you. That's normal. A \"support\" number that only shows up in an ad or on a random website is not, so stick to the channel listed for each store below."
     },
     "social": {
       "label": "Social Media",
       "navLabel": "Social",
-      "description": "Social networks don't really do phone support — here's the actual way in for each one.",
-      "intro": "If you're looking for a phone number for a social network, the honest answer is usually that there isn't one. Platforms like Facebook, Instagram, TikTok and X run support through help centers, in-app reporting tools and web forms, because they serve billions of free accounts. That gap is exactly what scammers exploit: fake \"Instagram support\" numbers and \"account recovery\" services are some of the most common traps out there. No real platform will ask you for your password or a login code over the phone. If you're locked out, start with the official recovery flow — it's built to check your identity using things only the real owner should have, like your email, phone number or a selfie video. Each listing below links to that company's own help page, so you can skip the guesswork."
+      "description": "Social networks rarely offer phone support. Here's the real way to reach each one.",
+      "intro": "Social networks almost never have a phone number you can call. Facebook, Instagram, TikTok and X handle support through help centers, in-app reporting and web forms, because they have billions of free accounts. Scammers know this, which is why fake \"Instagram support\" numbers and paid \"account recovery\" services are so common. No real platform will ask for your password or a login code over the phone. If you're locked out, start with the platform's own recovery steps. They check that you're the real owner using things like your email, your phone number or a short selfie video. Each listing below links straight to the company's own help page."
     },
     "email": {
       "label": "Email Providers",
       "navLabel": "Email",
-      "description": "Gmail, Outlook, Yahoo and others — getting back into an account, and fixing mail that won't send or arrive.",
-      "intro": "With free email accounts you generally won't find a phone line to call. Gmail, Outlook.com and Yahoo Mail lean on self-service recovery and help articles, while paid plans sometimes add chat or tickets. The most common reason people go looking for email support is a lockout, and the fastest fix is nearly always the provider's own account recovery page, used from a device and location you've signed in from before. Keep your recovery phone number and backup email up to date — it's the difference between a two-minute fix and a week of back-and-forth. Be careful with anyone who offers to \"recover\" your email for a fee or asks you to read out a verification code: that's how accounts get stolen, not saved."
+      "description": "Gmail, Outlook, Yahoo and more. Getting back into your account, and fixing mail that won't send or arrive.",
+      "intro": "Free email accounts usually don't come with a phone line. Gmail, Outlook.com and Yahoo Mail rely on self-service recovery and help articles, and some paid plans add chat or tickets. Most people looking for email support are locked out. The quickest fix is almost always the provider's own account recovery page, used from a device and place you've signed in from before. It's worth keeping your recovery phone number and backup email up to date, because they can turn a week of back-and-forth into a two-minute fix. Be careful with anyone who offers to \"recover\" your email for a fee or asks you to read out a verification code. That's how accounts get stolen."
     },
     "streaming": {
       "label": "Streaming",
-      "description": "Video and music subscriptions — billing, playback trouble, and how to change or cancel a plan.",
-      "intro": "Streaming support mostly comes down to two things: money and playback. On the money side — a failed payment, a price change, a plan you want to cancel — your account page usually has the answer, and canceling there takes effect without needing to talk to anyone. On the playback side, the old advice still works best: sign out and back in, restart the app and the device, and check whether the problem happens on a second device too. If it only happens on one, the device is the likely culprit; if it happens everywhere, it's worth contacting the service. Several streaming companies have moved to chat-only or callback support that starts from inside your account, so the listings below point you straight to that entry point."
+      "description": "Video and music subscriptions. Billing, playback trouble, and how to change or cancel a plan.",
+      "intro": "Most streaming problems are about either money or playback. For money problems, like a failed payment, a price change or a plan you want to cancel, start with your account page. You can usually cancel there without talking to anyone. For playback problems, the old advice still works: sign out and back in, restart the app and the device, and see whether the problem happens on a second device too. If it only happens on one device, that device is probably the cause. If it happens everywhere, contact the service. Several streaming companies now offer chat or a callback that you start from inside your account, and the listings below take you straight there."
     },
     "telecom": {
       "label": "Phone, Internet & TV",
       "navLabel": "Phone",
-      "description": "Mobile, home internet and TV providers — bills, outages, equipment, SIM and eSIM trouble, and plan changes.",
-      "intro": "Carriers are one of the few places where you can still reliably reach a person by phone, but they route calls by topic, so knowing what you need before you dial saves a lot of time. Billing and plan questions go to one team, technical problems such as no signal or a dead connection go to another, and device or SIM issues sometimes go to a third. Before you call about an outage, check the provider's outage map or app — if it's a known problem in your area, an agent can't fix it faster. Have your account PIN or security passcode ready, because carriers will ask for it. And never give that PIN to someone who calls you claiming to be from your carrier: SIM-swap fraud often starts exactly that way."
+      "description": "Mobile, home internet and TV providers. Bills, outages, equipment, SIM and eSIM trouble, and plan changes.",
+      "intro": "Phone and internet companies are one of the few places you can still reach a person by phone. They sort calls by topic, though, so it helps to know what you need before you dial. Billing and plan questions usually go to one team, technical problems like no signal or a dead connection to another, and device or SIM issues sometimes to a third. Before you call about an outage, check the provider's outage map or app. If it's a known problem in your area, an agent can't fix it any faster. Have your account PIN or security passcode ready, because they'll ask for it. Never give that PIN to someone who calls you saying they're from your carrier. That's how SIM-swap fraud often starts."
     },
     "shipping": {
       "label": "Shipping Carriers",
       "navLabel": "Shipping",
-      "description": "UPS, FedEx and USPS — tracking, late or missing packages, and filing a claim.",
-      "intro": "Here is something that trips a lot of people up: if you bought something online, the carrier usually isn't the one who can refund you. For a missing or damaged purchase, the seller is normally your first stop, because they're the carrier's actual customer and can open a claim or send a replacement. Contact the carrier directly when you're the one who shipped the package, when you need to change a delivery, or when tracking has stalled for several days. Have the full tracking number handy for any call or chat. Fake delivery texts — \"your package is held, pay a small fee\" — are extremely common, so only follow tracking links you get from the seller or that you type into the carrier's real website yourself."
+      "description": "UPS, FedEx and USPS. Tracking, late or missing packages, and filing a claim.",
+      "intro": "If you bought something online and it went missing, the carrier usually isn't the one who can refund you. Start with the seller. They're the carrier's actual customer, so they can open a claim or send a replacement. Contact the carrier yourself when you shipped the package, when you need to change a delivery, or when tracking hasn't moved for several days. Have the full tracking number ready for any call or chat. Fake delivery texts saying your package is held until you pay a small fee are very common. Only follow tracking links from the seller, or type the carrier's website address in yourself."
     },
     "airlines": {
       "label": "Airlines",
-      "description": "US airlines — rebooking, delays and cancellations, bags, refunds and loyalty accounts.",
-      "intro": "Airline support feels very different depending on the day. On a calm day, most questions — seats, bags, miles — can be handled in the app in a few minutes. On a bad weather day, phone hold times can stretch for hours, and the quickest route is usually the airline's app or website, which often offer rebooking options without an agent. If your flight is canceled, check the app before waiting on hold, and if you're at the airport, it can help to try the app, the phone line and the service desk at the same time. Airlines also run separate lines for baggage, refunds and loyalty programs, and calling the right one saves real time — the listings below include those extra numbers wherever the airline publishes them."
+      "description": "U.S. airlines. Rebooking, delays and cancellations, bags, refunds and loyalty accounts.",
+      "intro": "Getting help from an airline depends a lot on the day. On a quiet day, most questions about seats, bags or miles take a few minutes in the app. When bad weather hits, phone waits can run for hours, and the app or website is usually your best bet because it can often rebook you without an agent. If your flight is canceled, check the app before you join the phone line. At the airport, try the app, the phone line and the service desk at the same time. Airlines also run separate lines for baggage, refunds and loyalty programs, and calling the right one saves time. The listings below include those extra numbers wherever the airline publishes them."
     },
     "rideshare": {
       "label": "Rides & Delivery",
       "navLabel": "Rides",
-      "description": "Uber, Lyft, Instacart and others — trip problems, lost items, fare questions and safety.",
-      "intro": "Ride-hailing and delivery apps handle almost all of their support inside the app, tied to a specific trip or order. That's actually a good thing for you: starting from the trip itself means the support team can already see the route, the driver and the charge, so you don't have to explain everything from scratch. For a lost item, the app usually lets you contact the driver directly for a short window after the trip. Phone numbers for these companies are rare and often limited to safety emergencies during an active trip, which makes them a favorite target for fake support lines online. If something feels like an emergency, call 911 first and report to the app afterwards."
+      "description": "Uber, Lyft, Instacart and others. Trip problems, lost items, fare questions and safety.",
+      "intro": "Ride-hailing and delivery apps handle almost all support inside the app, tied to a specific trip or order. That works in your favor. When you start from the trip itself, support can already see the route, the driver and the charge, so you don't have to explain everything. If you left something behind, the app usually lets you contact the driver for a short time after the trip. These companies rarely publish phone numbers, and the ones they have are often only for safety emergencies during a trip. That makes them a favorite target for fake support lines online. In an emergency, call 911 first and report it to the app afterward."
     },
     "insurance": {
       "label": "Insurance",
-      "description": "Car and home insurers — claims, bills, policy changes and roadside help.",
-      "intro": "Insurance calls tend to fall into two buckets: routine admin (a payment, an ID card, a change to your policy) and something that just went wrong (an accident, a break-in, a burst pipe). For routine admin, the insurer's app or website is usually quickest. For a new claim, most insurers run a dedicated claims line, often around the clock — use that rather than the general number, and have your policy number, the date and place of the incident, and any photos ready. If anyone is hurt or in danger, call 911 first. Be wary of calls or texts that \"follow up\" on a claim and ask for payment details; if in doubt, hang up and call back on the number from your insurer's website or your policy documents."
+      "description": "Car and home insurers. Claims, bills, policy changes and roadside help.",
+      "intro": "Most insurance calls are either routine admin, like a payment, an ID card or a policy change, or about something that just went wrong, like an accident, a break-in or a burst pipe. Routine admin is usually quickest in the insurer's app or website. For a new claim, most insurers have a dedicated claims line, often open around the clock, so use that instead of the general number. Have your policy number, the date and place of the incident, and any photos ready. If anyone is hurt or in danger, call 911 first. Be wary of calls or texts that \"follow up\" on a claim and ask for payment details. If you're unsure, hang up and call the number on your insurer's website or your policy documents."
     },
     "payments": {
       "label": "Banks & Money Apps",
       "navLabel": "Money",
-      "description": "Chase, Bank of America, Capital One, OnePay, Venmo, Cash App, Zelle and buy-now-pay-later apps — help with payments, cards, disputes and account access.",
-      "intro": "Banks and money apps are where a fast, correct answer matters most — and where fake support is most dangerous. Big banks publish several numbers, one per product: checking and savings, credit cards, auto loans and mortgages each have their own line, and calling the right one saves real time. Before you call, open the transaction in the app: its status often answers the question, and you'll want the date, amount and recipient to hand anyway. Payments sent to the wrong person can be hard to reverse, so contact the bank or app quickly if that happens. Zelle is different from the rest: when you use it inside your bank's app, your bank handles support, so the number on the back of your debit card is the one to call. Above all, no real bank or money app will ask you to share a sign-in code, send a \"test\" payment or move money to \"protect\" it. Anyone who does is a scammer, whatever number they called from."
+      "description": "Chase, Bank of America, Capital One, OnePay, Venmo, Cash App, Zelle and buy-now-pay-later apps. Help with payments, cards, disputes and account access.",
+      "intro": "With banks and money apps, getting the right answer quickly matters, and fake support does the most damage. Big banks publish a separate number for each product, so checking and savings, credit cards, auto loans and mortgages each have their own line. Calling the right one saves time. Before you call, open the transaction in the app. Its status often answers the question, and you'll need the date, amount and recipient anyway. Payments sent to the wrong person can be hard to reverse, so contact the bank or app quickly if that happens. Zelle works differently. When you use it inside your bank's app, your bank handles support, so call the number on the back of your debit card. No real bank or money app will ask you to share a sign-in code, send a \"test\" payment or move your money somewhere to \"protect\" it. Anyone who asks is a scammer, whatever number they call from."
     },
     "tech": {
       "label": "Tech & Devices",
       "navLabel": "Tech",
-      "description": "Phones, computers and device makers — help with repairs, accounts, subscriptions and lost devices.",
-      "intro": "Device support usually splits into three kinds of problems: something isn't working (an update failed, the screen is cracked, the battery drains), something about your account (a forgotten passcode, a subscription charge you don't recognize), or something lost or stolen. For the first, the maker's support app or website can usually run a diagnostic or book a repair, and backing up your device before any repair is the single best habit. For account problems, use only the company's official recovery steps — recovery can take time on purpose, and anyone offering to \"unlock\" a device or account for a fee is a scammer. For lost devices, location and remote-lock tools work best if they were turned on before the device went missing, so it's worth checking those settings today. Tech-support scams often start with a pop-up or call claiming your device is infected: real companies don't call you out of the blue to fix your computer."
+      "description": "Phones, computers and device makers. Help with repairs, accounts, subscriptions and lost devices.",
+      "intro": "Device problems usually fall into three groups. Something isn't working, like a failed update, a cracked screen or a battery that drains fast. Something's wrong with your account, like a forgotten passcode or a subscription charge you don't recognize. Or a device is lost or stolen. For the first kind, the maker's support app or website can usually run a check or book a repair, and you should always back up your device before a repair. For account problems, only use the company's own recovery steps. Recovery can take a while on purpose, and anyone offering to \"unlock\" a device or account for a fee is running a scam. Location and remote-lock tools only help if they were on before the device went missing, so check those settings today. Tech-support scams often start with a pop-up or a call saying your device is infected. Real companies don't call you out of the blue to fix your computer."
     }
   }
 }

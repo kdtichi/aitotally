@@ -17,7 +17,7 @@ SITE_FAQ = [
     ("Is AI Totally part of any of the companies listed?",
      "No. AI Totally is completely independent. We aren&rsquo;t owned by, paid by or partnered with any company on this site, and we can&rsquo;t access anyone&rsquo;s account."),
     ("Where do your phone numbers come from?",
-     "From each company&rsquo;s own website &mdash; its help center or contact page. We never use forums, other directories or ads as a source. Every company page links to the exact page we checked and shows the date we checked it."),
+     "From each company&rsquo;s own website, usually its help center or contact page. We never use forums, other directories or ads as a source. Every company page links to the exact page we checked and shows the date we checked it."),
     ("Why is there no phone number for some companies?",
      "Because the company doesn&rsquo;t publish one. Lots of social networks, email providers and apps only offer chat, forms or help articles. Instead of guessing, we tell you that and send you to the channel that really exists."),
     ("What should I do if a number on your site is wrong?",
@@ -75,7 +75,7 @@ def render_home() -> str:
 <section class="container">
   <div class="quick-answer" style="margin:0 auto;">
     <span class="quick-answer__label">What is AI Totally?</span>
-    <p>{name} is a free, independent customer service finder. For {count} well-known companies, it shows the phone number, chat link and support hours each company publishes on its own website &mdash; and says plainly when a company has no phone line at all.</p>
+    <p>{name} is a free, independent customer service finder. For {count} well-known companies, it shows the phone number, chat link and support hours each company publishes on its own website, and says plainly when a company has no phone line at all.</p>
   </div>
 </section>
 
@@ -107,7 +107,7 @@ def render_home() -> str:
       <div class="how-step"><div class="num">02</div><h3>See where it came from</h3>
         <p>Each listing links to the page on the company&rsquo;s own site where we found it, along with the date we checked.</p></div>
       <div class="how-step"><div class="num">03</div><h3>Contact them yourself</h3>
-        <p>Tap to call or open the official chat. You go straight to the company &mdash; we never sit in the middle or ask for your details.</p></div>
+        <p>Tap to call or open the official chat. You go straight to the company. We never sit in the middle or ask for your details.</p></div>
     </div>
   </div>
 </section>
@@ -128,12 +128,12 @@ def render_home() -> str:
 
     desc = SITE["description"]
     json_ld = script([
-        webpage_node("/", "{} — independent customer service finder".format(NAME), desc, page_updated("/"),
+        webpage_node("/", "{}: independent customer service finder".format(NAME), desc, page_updated("/"),
                      speakable=True, extra={"mainEntity": {"@id": "https://" + SITE["domain"] + "/#list"}}),
         item_list_node("/", "Companies on {}".format(NAME), [(b["name"], "/brand/{}/".format(b["slug"])) for b in BRANDS]),
         faq_node("/", home_faq),
     ])
-    return layout(title="{} — Find Real Customer Service Numbers & Chat".format(NAME),
+    return layout(title="{}: Find Real Customer Service Numbers & Chat".format(NAME),
                   description=desc, path="/", body=body, json_ld=json_ld)
 
 
@@ -142,7 +142,7 @@ def category_summary(with_phone: int, total: int, label: str) -> str:
     if with_phone == total:
         return "Every company {} ({}) publishes a customer service phone number.".format(where, total)
     if with_phone == 0:
-        return "None of the {} companies {} publishes a customer service phone number &mdash; support runs through chat, forms or help centers.".format(total, where)
+        return "None of the {} companies {} publishes a customer service phone number. They offer chat, forms or help centers instead.".format(total, where)
     verb = "publishes" if with_phone == 1 else "publish"
     rest = total - with_phone
     tail = "the other one relies" if rest == 1 else "the other {} rely".format(rest)
@@ -163,7 +163,7 @@ def render_category(cat_slug: str) -> str:
   <span class="cat-row__arrow" aria-hidden="true">&rarr;</span>
 </a>""".format(slug=b["slug"], mark=initial_mark(b["name"]), name=esc(b["name"]),
                meta=("Phone + " + channel[b.get("chatType") or "form"]) if b.get("phone")
-               else "No phone line &mdash; {} only".format(channel[b.get("chatType") or "form"])) for b in members)
+               else "No phone line, {} only".format(channel[b.get("chatType") or "form"])) for b in members)
     with_phone = sum(1 for b in members if b.get("phone"))
     summary = category_summary(with_phone, len(members), cat["label"])
 
@@ -183,7 +183,7 @@ def render_category(cat_slug: str) -> str:
 </section>
 <section class="container">
   <div class="prose" style="max-width:68ch;border-top:1px solid var(--rule);padding-top:32px;">
-    <h2 class="label-heading">Getting help from {label_lower} companies</h2>
+    <h2 class="label-heading">Good to know before you get in touch</h2>
     <p>{intro}</p>
   </div>
 </section>
@@ -192,7 +192,7 @@ def render_category(cat_slug: str) -> str:
            summary=summary, rows=rows, intro=esc(cat["intro"]))
 
     updated = max([b["verifiedDate"] for b in members] + [SITE.get("copyUpdated", SITE["launchDate"])])
-    desc = "Verified customer service contacts for {} companies — phone numbers, chat links and hours, each checked against the company's own site.".format(cat["label"].lower())
+    desc = "Verified customer service contacts for {} companies: phone numbers, chat links and hours, each checked against the company's own site.".format(cat["label"].lower())
     json_ld = script([
         webpage_node(path, "{} customer service".format(cat["label"]), desc, updated, page_type="CollectionPage",
                      speakable=True, extra={"mainEntity": {"@id": "https://" + SITE["domain"] + path + "#list"}}),
@@ -222,7 +222,7 @@ def info_page(*, path: str, eyebrow: str, h1: str, title: str, description: str,
 
 def render_about() -> str:
     prose = """
-<p>Search for almost any company&rsquo;s support number and you&rsquo;ll find pages that look official but aren&rsquo;t &mdash; some send you to a paid call line, others to someone pretending to be the company. {name} is the simple alternative: the contact details each company actually publishes, with a link to prove it.</p>
+<p>Search for almost any company&rsquo;s support number and you&rsquo;ll find pages that look official but aren&rsquo;t. Some send you to a paid call line, others to someone pretending to be the company. {name} is the simple alternative: the contact details each company actually publishes, with a link to prove it.</p>
 <h2>What you get here</h2>
 <p>For every company we list, we look up the phone number, chat or contact link, and support hours on that company&rsquo;s own website, then link you straight to it. If a company doesn&rsquo;t offer a phone line, we say so instead of filling the gap.</p>
 <h2>What we&rsquo;re not</h2>
@@ -230,7 +230,7 @@ def render_about() -> str:
 <h2>Keeping things accurate</h2>
 <p>Each company page shows when we last checked it and which official page we used. Companies change numbers and hours without warning, so if something looks off, <a href="/contact/">tell us</a> and we&rsquo;ll check it again. The full standard is in our <a href="/editorial-policy/">editorial policy</a>.</p>
 <h2>Who&rsquo;s behind it</h2>
-<p>{operator} {name} is an independent, online-only project &mdash; there&rsquo;s no call center or office to visit. The best way to reach us is by email at <a href="mailto:{email}">{email}</a>.</p>
+<p>{operator} {name} is an independent, online-only project. There&rsquo;s no call center or office to visit. The best way to reach us is by email at <a href="mailto:{email}">{email}</a>.</p>
 """.format(name=esc(NAME), email=esc(SITE["contactEmail"]), operator=operator_sentence())
     return info_page(path="/about/", eyebrow="About", h1="Real contact details, nothing in between.",
                      title="About {} | Independent Customer Service Finder".format(NAME),
@@ -247,7 +247,7 @@ def render_contact() -> str:
 <div class="contact-card"><h2>Missing a company?</h2>
   <p>Send us the name and we&rsquo;ll look at adding a verified listing.</p>
   <a href="mailto:{email}">{email}</a></div>
-{operator_card}<p style="margin-top:24px;">Please don&rsquo;t send us account numbers, passwords or card details. We&rsquo;re independent, so we can&rsquo;t look up or change anything with the companies we list &mdash; for that, use the official contact option on the company&rsquo;s page.</p>
+{operator_card}<p style="margin-top:24px;">Please don&rsquo;t send us account numbers, passwords or card details. We&rsquo;re independent, so we can&rsquo;t look up or change anything with the companies we list. For that, use the official contact option on the company&rsquo;s page.</p>
 """.format(email=email, operator_card=(
         '<div class="contact-card"><h2>Who runs AI Totally</h2><p style="margin:0;">{}</p></div>'.format(operator_sentence())
         if operator_sentence() else ""))
@@ -262,7 +262,7 @@ def render_how_it_works() -> str:
 <h2>1. We only use the company&rsquo;s own website</h2>
 <p>Every number, chat link and set of hours on {name} comes from the company&rsquo;s official help or contact pages. Never from forums, other directories or ads. Each company page links to the exact source.</p>
 <h2>2. We tell you when there&rsquo;s no phone line</h2>
-<p>Many companies &mdash; especially social networks and email providers &mdash; don&rsquo;t offer phone support. We say that clearly and point you to the chat, form or help center they do offer.</p>
+<p>Many companies, especially social networks and email providers, don&rsquo;t offer phone support. We say that clearly and point you to the chat, form or help center they do offer.</p>
 <h2>3. We date every check</h2>
 <p>Each company page shows the date we last verified it. That date only changes when we actually recheck the source.</p>
 <h2>4. We stay out of the way</h2>
@@ -281,7 +281,7 @@ def render_how_it_works() -> str:
 """.format(name=esc(NAME))
     return info_page(path="/how-it-works/", eyebrow="How It Works", h1="How we check every listing.",
                      title="How {} Verifies Customer Service Numbers".format(NAME),
-                     description="How {} checks every phone number and chat link against the company's own website — plus how to spot a fake support line.".format(NAME),
+                     description="How {} checks every phone number and chat link against the company's own website, and how to spot a fake support line.".format(NAME),
                      prose=prose, icon='<div class="page-icon page-icon--wide">{}</div>'.format(HOW_IT_WORKS_ICON))
 
 

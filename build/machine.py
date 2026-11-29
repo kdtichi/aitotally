@@ -73,7 +73,7 @@ def llms_txt() -> str:
 
 
 def llms_full_txt() -> str:
-    out = ["# {} — full listings".format(NAME), "", "> {}".format(SITE["description"]), ""]
+    out = ["# {}: full listings".format(NAME), "", "> {}".format(SITE["description"]), ""]
     for b in BRANDS:
         out += [
             "## {} customer service".format(b["name"]), "",
@@ -86,9 +86,9 @@ def llms_full_txt() -> str:
         if b.get("phoneNote"):
             out.append("Other numbers/notes: {}".format(b["phoneNote"]))
         out += [
-            "Online help: {} — {}".format(b["chatLabel"], b["chatUrl"]),
+            "Online help: {} ({})".format(b["chatLabel"], b["chatUrl"]),
             "Hours: {}".format(_plain(hours_sentence(b))),
-            "Source: {} — {}".format(b["sourceLabel"], b["sourceUrl"]),
+            "Source: {} ({})".format(b["sourceLabel"], b["sourceUrl"]),
             "Last verified: {}".format(b["verifiedDate"]), "",
             "Quick answer: {}".format(_plain(quick_answer(b))), "",
         ]

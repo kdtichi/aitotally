@@ -89,7 +89,7 @@ def page_faqs(s: dict) -> list:
     return [
         ("Why don&rsquo;t some companies offer phone support?",
          "Companies don&rsquo;t usually say why. In our data the gap is concentrated in free, account-based "
-         "services &mdash; social networks, email and streaming &mdash; which steer people to help centers, "
+         "services (social networks, email and streaming), which steer people to help centers, "
          "in-app tools and chat instead of a phone line."),
         ("Is a phone number I found online for one of these companies real?",
          "Treat it with suspicion. For the {} companies listed here, we found no customer service number on "
@@ -163,7 +163,7 @@ def render_research() -> str:
     faqs = page_faqs(s)
     crumbs = [("Home", "/"), ("Research", PATH)]
     updated = page_updated(PATH)
-    description = "{}% of {} big companies publish no customer service phone number. See which ones, by category, and what they offer instead — with downloadable data.".format(
+    description = "{}% of {} big companies publish no customer service phone number. See which ones, by category, and what they offer instead, with downloadable data.".format(
         s["pct_without"], s["total"])
     body = """
 <article class="page-hero container">
@@ -183,7 +183,7 @@ def render_research() -> str:
     <h2>Why this matters</h2>
     <p>When a company publishes no phone number, people searching for one are more likely to find fake &ldquo;support lines&rdquo; in ads or on look-alike websites. If a company on this list is answering your call, check that you dialled a number from its own website or app.</p>
     <h2>How we collected the data</h2>
-    <p>For each company, we checked its own help center or contact pages and recorded the phone number, online channel and hours it publishes &mdash; never forums, other directories or ads. A company counts as publishing a number when a customer service phone number appears on those pages; a department line, such as a technical support line, also counts. Each company&rsquo;s page on {name} links to the exact source and shows the date it was checked. The figures here update automatically whenever a listing is rechecked.</p>
+    <p>For each company, we checked its own help center or contact pages and recorded the phone number, online channel and hours it publishes. We never use forums, other directories or ads. A company counts as publishing a number when a customer service phone number appears on those pages; a department line, such as a technical support line, also counts. Each company&rsquo;s page on {name} links to the exact source and shows the date it was checked. The figures here update automatically whenever a listing is rechecked.</p>
     <h2>Download and cite this data</h2>
     <p>Download the full dataset as a spreadsheet-friendly file: <a href="{csv}" download>customer-service-contacts.csv</a> ({total} companies). If you use it, please cite and link to this page:</p>
     <p class="cite-box">{name}. &ldquo;{title}&rdquo; {upd_h}. {url}</p>

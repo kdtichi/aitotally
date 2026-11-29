@@ -24,7 +24,7 @@
       "issues": [
         {
           "issue": "Find my order or track a shipment",
-          "tip": "Open the order in your Temu account first — the tracking details sit right there. If nothing has moved for several days, reach out through the chat above with your order number to hand."
+          "tip": "Open the order in your Temu account first. The tracking details are right there. If nothing has moved for several days, message support through the chat above and have your order number ready."
         },
         {
           "issue": "Cancel an order",
@@ -40,7 +40,7 @@
         },
         {
           "issue": "Payment and promo codes",
-          "tip": "Re-type the code carefully and check its expiry date and any minimum spend — those cover most failures. If a charge looks wrong, compare it against the order total in your account before contacting support."
+          "tip": "Re-type the code carefully and check its expiry date and any minimum spend. Those three things explain most codes that won't work. If a charge looks wrong, compare it with the order total in your account before you contact support."
         }
       ]
     },
@@ -75,7 +75,7 @@
         },
         {
           "issue": "Managing your account",
-          "tip": "Most settings — name, email, phone, addresses — are in your account settings. If you can't sign in at all, use the account recovery link on the sign-in page rather than a number found elsewhere."
+          "tip": "Your name, email, phone number and addresses are all in your account settings. If you can't sign in at all, use the account recovery link on the sign-in page, not a number you found somewhere else."
         },
         {
           "issue": "Security and privacy",
@@ -99,7 +99,7 @@
       "phone": "855-431-0459",
       "phoneNote": "Available 24/7, alongside chat in the DoorDash app and on the website.",
       "chatUrl": "https://help.doordash.com/consumers",
-      "chatLabel": "DoorDash Help Center — Consumers",
+      "chatLabel": "DoorDash Help Center: Consumers",
       "chatType": "chat",
       "hours": {
         "mode": "247"
@@ -110,7 +110,7 @@
       "issues": [
         {
           "issue": "Order never arrived",
-          "tip": "Check the order in the app first — it may show a delivery photo or a status update. If it truly never came, report it from that order so support can see the driver's route and timing."
+          "tip": "Check the order in the app first. It may show a delivery photo or a status update. If it really never came, report it from that order so support can see the driver's route and timing."
         },
         {
           "issue": "Missing or incorrect items",
@@ -118,7 +118,7 @@
         },
         {
           "issue": "Cancel an order",
-          "tip": "Cancel from the order screen as early as possible — once the restaurant starts preparing food, your options get narrower. If the button isn't there, contact support right away."
+          "tip": "Cancel from the order screen as early as you can. Once the restaurant starts making your food, you have fewer options. If the button isn't there, contact support right away."
         },
         {
           "issue": "DashPass membership questions",
@@ -126,7 +126,7 @@
         },
         {
           "issue": "Getting started / availability",
-          "tip": "Enter your exact address in the app to see which stores deliver to you — availability varies street by street. Support can help if the app won't accept your address."
+          "tip": "Enter your exact address in the app to see which stores deliver to you. Availability can change from one street to the next. Support can help if the app won't accept your address."
         }
       ]
     },
@@ -158,7 +158,7 @@
         },
         {
           "issue": "Login and password recovery",
-          "tip": "Use the \"Forgot password?\" link on the official Facebook login page and try from a phone or computer you've used before. Ignore anyone offering to recover your account for money — that's a scam."
+          "tip": "Use the \"Forgot password?\" link on the official Facebook login page, ideally from a phone or computer you've used before. If someone offers to get your account back for money, it's a scam."
         },
         {
           "issue": "Privacy and security",
@@ -231,7 +231,7 @@
       "phone": null,
       "phoneAltNote": "X provides help articles and a topic-based Contact Us form rather than a phone line or live chat.",
       "chatUrl": "https://help.x.com/en/forms",
-      "chatLabel": "X Help Center — Contact Us form",
+      "chatLabel": "X Help Center: Contact Us form",
       "chatType": "form",
       "hours": {
         "mode": "unspecified",
@@ -239,11 +239,11 @@
       },
       "verifiedDate": "2026-09-08",
       "sourceUrl": "https://help.x.com/en/forms",
-      "sourceLabel": "X Help Center — Contact Us form",
+      "sourceLabel": "X Help Center: Contact Us form",
       "issues": [
         {
           "issue": "Locked or suspended account",
-          "tip": "Sign in and follow the on-screen steps first — many locks clear once you confirm your phone number or email. If you think a suspension is a mistake, submit an appeal through X's help forms."
+          "tip": "Sign in and follow the on-screen steps first. Many locks clear once you confirm your phone number or email. If you think a suspension is a mistake, send an appeal through X's help forms."
         },
         {
           "issue": "Problems with account access",
@@ -274,7 +274,7 @@
         "google account help"
       ],
       "phone": null,
-      "phoneAltNote": "Free personal Gmail accounts don't have a live phone or chat channel — support is through self-service help articles and a peer-to-peer Help Community forum, not Google staff.",
+      "phoneAltNote": "Free personal Gmail accounts don't have a live phone or chat channel. Help comes from self-service articles and a peer-to-peer Help Community forum, not from Google staff.",
       "chatUrl": "https://support.google.com/mail/",
       "chatLabel": "Google Mail Help Center",
       "chatType": "none",
@@ -288,7 +288,7 @@
       "issues": [
         {
           "issue": "Gmail messages are missing",
-          "tip": "Check Spam, Trash, All Mail and the search bar first, then look at your filters and forwarding settings — a filter can quietly archive or delete mail. Google's help pages walk through each check."
+          "tip": "Look in Spam, Trash and All Mail, and try the search bar. Then check your filters and forwarding settings, because a filter can quietly archive or delete mail. Google's help pages walk through each check."
         },
         {
           "issue": "Unwanted or suspicious emails",
@@ -304,7 +304,7 @@
         },
         {
           "issue": "Rejected or bounced messages",
-          "tip": "Read the bounce message — it usually says why, such as a wrong address, a full mailbox or a blocked attachment. Double-check the address before trying again."
+          "tip": "Read the bounce message. It usually tells you why, like a wrong address, a full mailbox or a blocked attachment. Double-check the address before you try again."
         }
       ]
     },
@@ -319,9 +319,9 @@
         "microsoft account help"
       ],
       "phone": null,
-      "phoneAltNote": "Its official Contact Us page instead asks you to sign in and choose a product first — self-service options appear, with live chat available if needed.",
+      "phoneAltNote": "Its official Contact Us page asks you to sign in and choose a product first. You'll see self-service options, with live chat if you need it.",
       "chatUrl": "https://support.microsoft.com/contactus",
-      "chatLabel": "Microsoft Support — Contact Us",
+      "chatLabel": "Microsoft Support: Contact Us",
       "chatType": "chat",
       "hours": {
         "mode": "unspecified",
@@ -329,7 +329,7 @@
       },
       "verifiedDate": "2026-09-08",
       "sourceUrl": "https://support.microsoft.com/contactus",
-      "sourceLabel": "Microsoft Support — Contact Us",
+      "sourceLabel": "Microsoft Support: Contact Us",
       "issues": [
         {
           "issue": "Get started / add an account",
@@ -373,7 +373,7 @@
       },
       "verifiedDate": "2026-09-08",
       "sourceUrl": "https://help.yahoo.com/kb/SLN28796.html",
-      "sourceLabel": "Yahoo — Get help from Yahoo customer support",
+      "sourceLabel": "Yahoo: Get help from Yahoo customer support",
       "issues": [
         {
           "issue": "Reset or change password",
@@ -417,7 +417,7 @@
       },
       "verifiedDate": "2026-09-08",
       "sourceUrl": "https://corporate.walmart.com/about/contact",
-      "sourceLabel": "Walmart Corporate — Contact Us",
+      "sourceLabel": "Walmart Corporate: Contact Us",
       "issues": [
         {
           "issue": "Track your order",
@@ -425,7 +425,7 @@
         },
         {
           "issue": "Edit or cancel an order",
-          "tip": "Open the order in Purchase history — if it hasn't been processed yet, you may be able to change or cancel it there. Act quickly, because the window can be short."
+          "tip": "Open the order in Purchase history. If it hasn't been processed yet, you may be able to change or cancel it there. Do it quickly, because the window can be short."
         },
         {
           "issue": "Returns and refunds",
@@ -457,7 +457,7 @@
       "chatType": "form",
       "hours": {
         "mode": "unspecified",
-        "text": "No support hours are published — eBay's help center uses an automated assistant rather than live hours."
+        "text": "No support hours are published. eBay's help center uses an automated assistant rather than live hours."
       },
       "verifiedDate": "2026-09-08",
       "sourceUrl": "https://www.ebay.com/help/home",
@@ -465,7 +465,7 @@
       "issues": [
         {
           "issue": "Buying and order issues",
-          "tip": "Message the seller first from the order details — many problems get fixed fastest that way. If that doesn't solve it, you can open a request with eBay from the same order."
+          "tip": "Message the seller first from the order details. A lot of problems get sorted fastest that way. If that doesn't work, you can open a request with eBay from the same order."
         },
         {
           "issue": "Selling questions",
@@ -481,7 +481,7 @@
         },
         {
           "issue": "Shipping and tracking",
-          "tip": "Tracking is on the order details page. If the item is late, message the seller before opening a request — they can often check with the carrier."
+          "tip": "Tracking is on the order details page. If the item is late, message the seller before you open a request. They can often check with the carrier for you."
         }
       ]
     },
@@ -497,7 +497,7 @@
       "phone": "1-800-440-0680",
       "phoneNote": "For Target.com order issues specifically, Target also lists 1-800-591-3869, plus live chat.",
       "chatUrl": "https://www.target.com/help/contact-us/target-com-order-experience",
-      "chatLabel": "Target Help — Contact Us",
+      "chatLabel": "Target Help: Contact Us",
       "chatType": "form",
       "hours": {
         "mode": "unspecified",
@@ -505,7 +505,7 @@
       },
       "verifiedDate": "2026-09-08",
       "sourceUrl": "https://corporate.target.com/about/contact-help",
-      "sourceLabel": "Target Corporate — Contact & Help",
+      "sourceLabel": "Target Corporate: Contact & Help",
       "issues": [
         {
           "issue": "Track or manage a Target.com order",
@@ -521,7 +521,7 @@
         },
         {
           "issue": "Target GiftCard",
-          "tip": "Check the balance on Target's website or in the app. Never pay anyone with gift cards because they asked you to over the phone — no real company or agency asks for that."
+          "tip": "Check the balance on Target's website or in the app. Never pay anyone in gift cards because they asked you to over the phone. No real company or government agency asks for that."
         },
         {
           "issue": "Report a security or fraud concern",
@@ -561,7 +561,7 @@
         },
         {
           "issue": "Price Match Guarantee",
-          "tip": "Have the competitor's listing ready — a link or screenshot showing the price — and check Best Buy's price match terms before asking."
+          "tip": "Have the competitor's listing ready, either a link or a screenshot showing the price, and read Best Buy's price match terms before you ask."
         },
         {
           "issue": "Product repair and support",
@@ -583,7 +583,7 @@
         "shein phone number"
       ],
       "phone": "1-833-853-8668",
-      "phoneNote": "Phone support: Monday–Friday, 9 a.m.–6 p.m. Pacific time. Live chat runs longer hours — see below.",
+      "phoneNote": "Phone support: Monday–Friday, 9 a.m.–6 p.m. Pacific time. Live chat runs longer hours (see below).",
       "chatUrl": "https://us.shein.com/contact-us.html",
       "chatLabel": "Shein Contact Us",
       "chatType": "chat",
@@ -633,7 +633,7 @@
       "chatType": "none",
       "hours": {
         "mode": "unspecified",
-        "text": "Not applicable — support is self-service and in-app."
+        "text": "Not applicable. Support is self-service and in the app."
       },
       "verifiedDate": "2026-09-08",
       "sourceUrl": "https://support.tiktok.com/en",
@@ -673,11 +673,11 @@
       "phone": null,
       "phoneAltNote": "LinkedIn support is handled through a web-based Contact Us form.",
       "chatUrl": "https://www.linkedin.com/help/linkedin/ask",
-      "chatLabel": "LinkedIn Help — Contact Us",
+      "chatLabel": "LinkedIn Help: Contact Us",
       "chatType": "form",
       "hours": {
         "mode": "unspecified",
-        "text": "Not applicable — support is form-based, not live."
+        "text": "Not applicable. Support is through a form, not live."
       },
       "verifiedDate": "2026-09-08",
       "sourceUrl": "https://www.linkedin.com/help/linkedin",
@@ -717,11 +717,11 @@
       "phone": null,
       "phoneAltNote": "Snapchat support is handled through a Contact Us ticket form.",
       "chatUrl": "https://help.snapchat.com/hc/en-us/requests/new",
-      "chatLabel": "Snapchat Support — Contact Us",
+      "chatLabel": "Snapchat Support: Contact Us",
       "chatType": "form",
       "hours": {
         "mode": "unspecified",
-        "text": "Not applicable — support is ticket-based."
+        "text": "Not applicable. Support works through tickets."
       },
       "verifiedDate": "2026-09-08",
       "sourceUrl": "https://help.snapchat.com",
@@ -761,11 +761,11 @@
       "phone": null,
       "phoneAltNote": "Pinterest support is handled through a guided, topic-based Contact form.",
       "chatUrl": "https://help.pinterest.com/en/contact",
-      "chatLabel": "Pinterest Help — Contact Us",
+      "chatLabel": "Pinterest Help: Contact Us",
       "chatType": "form",
       "hours": {
         "mode": "unspecified",
-        "text": "Not applicable — support is form-based."
+        "text": "Not applicable. Support is through a form."
       },
       "verifiedDate": "2026-09-08",
       "sourceUrl": "https://help.pinterest.com",
@@ -809,7 +809,7 @@
       "chatType": "form",
       "hours": {
         "mode": "unspecified",
-        "text": "Not applicable — support is ticket-based."
+        "text": "Not applicable. Support works through tickets."
       },
       "verifiedDate": "2026-09-08",
       "sourceUrl": "https://support.reddithelp.com/hc/en-us/p/redditor_help_center",
@@ -850,7 +850,7 @@
       "phone": "1-800-275-2273",
       "phoneNote": "Apple's U.S. support line, listed on Apple's Contact Apple Support page. Apple routes iCloud and Apple Account issues through this support flow rather than a dedicated iCloud number. (1-800-MY-APPLE is Apple's sales and online-store line, not support.)",
       "chatUrl": "https://support.apple.com/en-us/icloud",
-      "chatLabel": "Apple Support — iCloud",
+      "chatLabel": "Apple Support: iCloud",
       "chatType": "form",
       "hours": {
         "mode": "unspecified",
@@ -935,13 +935,13 @@
         "proton mail help"
       ],
       "phone": null,
-      "phoneAltNote": "Proton doesn't offer phone support by design — support is via ticket for paid users and self-service articles for everyone.",
+      "phoneAltNote": "Proton doesn't offer phone support by design. Paid users can open a ticket, and everyone can use the self-service articles.",
       "chatUrl": "https://proton.me/support/mail",
       "chatLabel": "Proton Mail Support",
       "chatType": "none",
       "hours": {
         "mode": "unspecified",
-        "text": "Not applicable — no phone or live chat support is offered."
+        "text": "Not applicable. There's no phone or live chat support."
       },
       "verifiedDate": "2026-09-08",
       "sourceUrl": "https://proton.me/support/mail",
@@ -980,17 +980,17 @@
         "netflix help"
       ],
       "phone": null,
-      "phoneAltNote": "Netflix's Contact Us flow asks you to describe your issue first, then may offer a callback or chat tied to your account — no general number is printed on the page.",
+      "phoneAltNote": "Netflix's Contact Us flow asks you to describe your issue first, then may offer a callback or chat tied to your account. No general number is printed on the page.",
       "chatUrl": "https://help.netflix.com/en/contactus",
-      "chatLabel": "Netflix Help — Contact Us",
+      "chatLabel": "Netflix Help: Contact Us",
       "chatType": "form",
       "hours": {
         "mode": "unspecified",
-        "text": "Not stated — availability depends on the issue you select."
+        "text": "Not stated. Availability depends on the issue you pick."
       },
       "verifiedDate": "2026-09-08",
       "sourceUrl": "https://help.netflix.com/en/contactus",
-      "sourceLabel": "Netflix Help Center — Contact Us",
+      "sourceLabel": "Netflix Help Center: Contact Us",
       "issues": [
         {
           "issue": "Streaming and playback issues",
@@ -1054,7 +1054,7 @@
         },
         {
           "issue": "Cancel or change your subscription",
-          "tip": "Cancel or change your plan from your account page — not the app store, unless you subscribed through the app store. You'll keep Premium until the end of the billing period."
+          "tip": "Cancel or change your plan from your account page. Only use the app store if that's where you subscribed. You'll keep Premium until the end of the billing period."
         }
       ]
     },
@@ -1070,7 +1070,7 @@
       "phone": null,
       "phoneAltNote": "Hulu explicitly states its support is chat-based, not phone.",
       "chatUrl": "https://help.hulu.com/s/",
-      "chatLabel": "Hulu Help — Get in Touch",
+      "chatLabel": "Hulu Help: Get in Touch",
       "chatType": "chat",
       "hours": {
         "mode": "247"
@@ -1113,15 +1113,15 @@
       "phone": "800-922-0204",
       "phoneNote": "For Fios account, billing, or technical support, Verizon lists a separate line: 800-837-4966.",
       "chatUrl": "https://www.verizon.com/support/contact-us/",
-      "chatLabel": "Verizon Support — Contact Us",
+      "chatLabel": "Verizon Support: Contact Us",
       "chatType": "form",
       "hours": {
         "mode": "unspecified",
-        "text": "Verizon lists different hours for mobile billing, mobile technical support, sales, and Fios on its official contact page — check the source link for the exact hours for your issue."
+        "text": "Verizon lists different hours for mobile billing, mobile technical support, sales and Fios on its official contact page. Check the source link for the hours that match your issue."
       },
       "verifiedDate": "2026-09-08",
       "sourceUrl": "https://www.verizon.com/support/contact-us/",
-      "sourceLabel": "Verizon Support — Contact Us",
+      "sourceLabel": "Verizon Support: Contact Us",
       "issues": [
         {
           "issue": "Connection or network issues",
@@ -1157,7 +1157,7 @@
       "phone": "800-331-0500",
       "phoneNote": "New service: 888-333-6651 (same hours). Traveling abroad: +1-314-925-6925, available 24/7.",
       "chatUrl": "https://www.att.com/support/contact-us/wireless",
-      "chatLabel": "AT&T Support — Contact Us",
+      "chatLabel": "AT&T Support: Contact Us",
       "chatType": "form",
       "hours": {
         "mode": "unspecified",
@@ -1165,7 +1165,7 @@
       },
       "verifiedDate": "2026-09-08",
       "sourceUrl": "https://www.att.com/support/contact-us/wireless",
-      "sourceLabel": "AT&T Support — Contact Us (Wireless)",
+      "sourceLabel": "AT&T Support: Contact Us (Wireless)",
       "issues": [
         {
           "issue": "Connection issues",
@@ -1250,11 +1250,11 @@
       "phoneNote": "For general customer service, UPS lists 1-800-742-5877.",
       "phoneLineLabel": "technical support line (website and account issues)",
       "chatUrl": "https://www.ups.com/us/en/support.page",
-      "chatLabel": "UPS Support — Contact Us",
+      "chatLabel": "UPS Support: Contact Us",
       "chatType": "chat",
       "hours": {
         "mode": "unspecified",
-        "text": "These hours are for UPS's general customer service line, 1-800-742-5877: Monday–Friday 7am–11pm, Saturday 8am–8pm, Eastern time. Other department lines have their own hours — see the source page."
+        "text": "These hours are for UPS's general customer service line, 1-800-742-5877: Monday–Friday 7am–11pm, Saturday 8am–8pm, Eastern time. Other department lines have their own hours, listed on the source page."
       },
       "verifiedDate": "2026-10-01",
       "sourceUrl": "https://www.ups.com/us/en/support.page",
@@ -1303,7 +1303,7 @@
       "chatType": "form",
       "hours": {
         "mode": "unspecified",
-        "text": "FedEx's official page describes the main line as available anytime, but does not state explicit hours. Department lines (billing, freight) have their own numbers — see the source page."
+        "text": "FedEx's official page describes the main line as available anytime, but doesn't state exact hours. Department lines (billing, freight) have their own numbers, listed on the source page."
       },
       "verifiedDate": "2026-10-01",
       "sourceUrl": "https://www.fedex.com/en-us/customer-support/call-us.html",
@@ -1396,7 +1396,7 @@
       "phone": "800-221-1212",
       "phoneNote": "Available 24/7. SkyMiles members: 800-323-2323. Baggage: 800-325-8224 (6am–midnight ET, daily). Refund status (weekdays only): 800-847-0578.",
       "chatUrl": "https://www.delta.com/us/en/need-help/overview",
-      "chatLabel": "Delta Need Help — Message Us",
+      "chatLabel": "Delta Need Help: Message Us",
       "chatType": "chat",
       "hours": {
         "mode": "247"
@@ -1407,7 +1407,7 @@
       "issues": [
         {
           "issue": "Flight changes or cancellations",
-          "tip": "Check the Fly Delta app first — it often offers rebooking options without waiting on the phone. If your flight is canceled, look at the app and the main line at the same time."
+          "tip": "Check the Fly Delta app first. It often offers rebooking options without a wait on the phone. If your flight is canceled, try the app and the main line at the same time."
         },
         {
           "issue": "Seats and upgrades",
@@ -1546,7 +1546,7 @@
       },
       "verifiedDate": "2026-10-01",
       "sourceUrl": "https://support.southwest.com/helpcenter/contact-us",
-      "sourceLabel": "Southwest Help Center — Contact Us",
+      "sourceLabel": "Southwest Help Center: Contact Us",
       "issues": [
         {
           "issue": "Booking and planning a trip",
@@ -1586,16 +1586,16 @@
       "phone": null,
       "phoneAltNote": "Uber's own help center states it directly: “While we don’t offer a customer service number for Uber riders, you can log in to your account to get personalized support.”",
       "chatUrl": "https://help.uber.com/riders",
-      "chatLabel": "Uber Help — Riders",
+      "chatLabel": "Uber Help: Riders",
       "chatType": "form",
       "hours": {
         "mode": "unspecified",
-        "text": "No public phone or chat hours are published — support is account-login-gated and personalized once you sign in."
+        "text": "No public phone or chat hours are published. Support opens up once you sign in to your account."
       },
       "verifiedDate": "2026-10-01",
       "sourceUrl": "https://help.uber.com/riders",
-      "sourceLabel": "Uber Help Center — Riders",
-      "scamWarningNote": "Uber does not publish a general customer service phone number for riders. A “Critical Safety Response Line” number circulates on third-party sites but could not be confirmed on an Uber-owned page — treat it as unverified.",
+      "sourceLabel": "Uber Help Center: Riders",
+      "scamWarningNote": "Uber doesn't publish a general customer service phone number for riders. A “Critical Safety Response Line” number circulates on third-party sites, but we couldn't confirm it on any Uber-owned page, so treat it as unverified.",
       "issues": [
         {
           "issue": "Trip issues",
@@ -1633,7 +1633,7 @@
         "lyft phone number"
       ],
       "phone": null,
-      "phoneAltNote": "Lyft's safety page states its safety team is available by phone or chat 24/7, but that number is surfaced only inside the app during an active trip — it is not published as a general public support line.",
+      "phoneAltNote": "Lyft's safety page says its safety team is available by phone or chat 24/7, but that number only appears inside the app during an active trip. It isn't published as a general support line.",
       "chatUrl": "https://help.lyft.com/hc/en-us",
       "chatLabel": "Lyft Help Center",
       "chatType": "form",
@@ -1691,7 +1691,7 @@
       },
       "verifiedDate": "2026-10-01",
       "sourceUrl": "https://www.instacart.com/help/section/809794019/1992925010",
-      "sourceLabel": "Instacart Help Center — Get Help",
+      "sourceLabel": "Instacart Help Center: Get Help",
       "issues": [
         {
           "issue": "Order tracking and shopper communication",
@@ -1740,7 +1740,7 @@
       },
       "verifiedDate": "2026-10-01",
       "sourceUrl": "https://www.geico.com/contact-us/phone/",
-      "sourceLabel": "GEICO Contact Us — Phone",
+      "sourceLabel": "GEICO Contact Us: Phone",
       "issues": [
         {
           "issue": "Filing or checking a claim",
@@ -1826,17 +1826,17 @@
         "allstate claims number"
       ],
       "phone": "1 (800) 726-6033",
-      "phoneNote": "Available 24/7 — handles quotes, coverage questions, policy management, billing, and filing or tracking a claim.",
+      "phoneNote": "Available 24/7 for quotes, coverage questions, policy changes, billing, and filing or tracking a claim.",
       "chatUrl": "https://www.allstate.com/help-support/contact",
-      "chatLabel": "Allstate Help & Support — Contact Us",
+      "chatLabel": "Allstate Help & Support: Contact Us",
       "chatType": "chat",
       "hours": {
         "mode": "247"
       },
       "verifiedDate": "2026-10-01",
       "sourceUrl": "https://www.allstate.com/help-support/contact",
-      "sourceLabel": "Allstate Help & Support — Contact Us",
-      "scamWarningNote": "A separate claims-only number and a roadside-assistance number circulate on third-party sites, but neither could be confirmed on an Allstate-owned page — treat them as unverified until confirmed.",
+      "sourceLabel": "Allstate Help & Support: Contact Us",
+      "scamWarningNote": "A separate claims-only number and a roadside-assistance number circulate on third-party sites, but we couldn't confirm either one on an Allstate-owned page. Treat them as unverified.",
       "issues": [
         {
           "issue": "Filing or tracking a claim",
@@ -1894,7 +1894,7 @@
         },
         {
           "issue": "Receiving and Sending Money",
-          "tip": "Check the transaction in your activity first to see its status. Before sending, double-check the recipient's details — payments sent to the wrong person can be hard to get back."
+          "tip": "Check the transaction in your activity to see its status. Before you send money, double-check the recipient's details, because payments to the wrong person can be hard to get back."
         },
         {
           "issue": "Spending and Saving Money",
@@ -1906,7 +1906,7 @@
         },
         {
           "issue": "Credit Card",
-          "tip": "Card balances, statements and payments are managed in the app. For a lost card or a charge you don't recognize, contact support right away — the phone line is open 24/7."
+          "tip": "Card balances, statements and payments are all in the app. For a lost card or a charge you don't recognize, contact support right away. The phone line is open 24/7."
         },
         {
           "issue": "Privacy",
@@ -1955,7 +1955,7 @@
         },
         {
           "issue": "Security & Privacy",
-          "tip": "Turn on extra security in settings and review who can see your transactions. Venmo's own Help Center has a guide to common scams — worth reading before paying someone you don't know."
+          "tip": "Turn on extra security in settings and check who can see your transactions. Venmo's own Help Center has a guide to common scams, and it's worth reading before you pay someone you don't know."
         },
         {
           "issue": "Buying & Selling with Venmo",
@@ -1994,11 +1994,11 @@
       "verifiedDate": "2026-11-04",
       "sourceUrl": "https://cash.app/help/contact",
       "sourceLabel": "Cash App: How to contact Cash Support",
-      "scamWarningNote": "Cash App says (800) 969-1940 is the only phone number customers can call for Cash App Support. Any other \"Cash App number\" — in search results, ads or social posts — is not Cash App. Real support won't ask for your PIN, sign-in code or a \"test\" payment.",
+      "scamWarningNote": "Cash App says (800) 969-1940 is the only phone number customers can call for Cash App Support. Any other \"Cash App number\" you find in search results, ads or social posts isn't Cash App. Real support won't ask for your PIN, sign-in code or a \"test\" payment.",
       "issues": [
         {
           "issue": "Sending a Payment",
-          "tip": "Check the $Cashtag, phone number or email carefully before you send — payments to the wrong person can be hard to reverse. Your activity feed shows whether a payment completed."
+          "tip": "Check the $Cashtag, phone number or email carefully before you send, because payments to the wrong person can be hard to reverse. Your activity feed shows whether a payment went through."
         },
         {
           "issue": "Receiving a Payment",
@@ -2034,18 +2034,18 @@
         "contact zelle"
       ],
       "phone": null,
-      "phoneAltNote": "Zelle's own support page says that when you use Zelle in your bank or credit union's app, your bank handles enrollment and payment issues — call the number on the back of your debit card.",
+      "phoneAltNote": "Zelle's own support page says that when you use Zelle in your bank or credit union's app, your bank handles enrollment and payment issues. Call the number on the back of your debit card.",
       "chatUrl": "https://www.zelle.com/support/contact-support",
       "chatLabel": "Zelle Support: Help Through Your Bank",
       "chatType": "none",
       "hours": {
         "mode": "unspecified",
-        "text": "Not applicable — support for Zelle in your banking app comes from your bank or credit union, on its own hours."
+        "text": "Not applicable. Support for Zelle in your banking app comes from your bank or credit union, on its own hours."
       },
       "verifiedDate": "2026-11-04",
       "sourceUrl": "https://www.zelle.com/contact-us",
       "sourceLabel": "Zelle Support and Contact Information page",
-      "scamWarningNote": "Because Zelle support runs through your bank, anyone who calls or texts claiming to be \"Zelle support\" and asks you to send money — even to \"yourself\" or to \"reverse\" a payment — is very likely a scammer. Hang up and call the number on the back of your debit card.",
+      "scamWarningNote": "Because Zelle support runs through your bank, anyone who calls or texts as \"Zelle support\" and asks you to send money is very likely a scammer, even if they say it's going to \"yourself\" or will \"reverse\" a payment. Hang up and call the number on the back of your debit card.",
       "issues": [
         {
           "issue": "Enrolling with Zelle",
@@ -2065,7 +2065,7 @@
         },
         {
           "issue": "Using Zelle with a Small Business Account",
-          "tip": "Check whether your bank offers Zelle for small business accounts and what limits apply — your bank sets those details."
+          "tip": "Ask your bank whether it offers Zelle for small business accounts and what limits apply. Your bank sets those details, not Zelle."
         }
       ],
       "supportVia": "your bank or credit union"
@@ -2112,7 +2112,7 @@
         },
         {
           "issue": "Account & Security",
-          "tip": "Update your personal details and security settings in the app. If you think someone else has accessed your account, contact Member Services right away — they're available 24/7."
+          "tip": "Update your personal details and security settings in the app. If you think someone else got into your account, contact Member Services right away. They're available 24/7."
         },
         {
           "issue": "Login issues and app errors",
@@ -2248,7 +2248,7 @@
       "verifiedDate": "2026-11-04",
       "sourceUrl": "https://www.xfinity.com/support/articles/protecting-from-fraud",
       "sourceLabel": "Xfinity Support: Protecting yourself from fraud",
-      "scamWarningNote": "Xfinity's own advice: if an email, text or call claiming to be from Comcast or Xfinity seems suspicious — especially if it asks for payment or personal information — call 1-800-XFINITY (1-800-934-6489) to confirm it's real. Never share a verification code with anyone.",
+      "scamWarningNote": "Xfinity's own advice: if an email, text or call claiming to be from Comcast or Xfinity seems suspicious, especially if it asks for payment or personal information, call 1-800-XFINITY (1-800-934-6489) to check it's real. Never share a verification code with anyone.",
       "issues": [
         {
           "issue": "Troubleshoot internet issues",
@@ -2256,7 +2256,7 @@
         },
         {
           "issue": "Check or report outages",
-          "tip": "Check Xfinity's outage information in the app or on its website first — if there's a known outage in your area, an agent can't fix it faster. Sign up for outage alerts so you know when it's resolved."
+          "tip": "Check Xfinity's outage information in the app or on its website first. If there's a known outage in your area, an agent can't fix it any faster. Sign up for outage alerts so you know when it's back."
         },
         {
           "issue": "Equipment and technical support",
@@ -2311,7 +2311,7 @@
         },
         {
           "issue": "Order cancellation",
-          "tip": "Check whether the order can still be canceled from your account — the sooner you ask, the better. Contact customer service if the option isn't there."
+          "tip": "See whether the order can still be canceled from your account. The sooner you ask, the better your chances. Contact customer service if the option isn't there."
         },
         {
           "issue": "Returns and refunds",
@@ -2457,7 +2457,7 @@
       "issues": [
         {
           "issue": "Credit cards",
-          "tip": "Chase lists a separate credit card line, 1-800-432-3117. Have your card handy — card questions are often fastest in the Chase app."
+          "tip": "Chase lists a separate credit card line, 1-800-432-3117. Have your card with you. Card questions are often quickest in the Chase app."
         },
         {
           "issue": "Checking, savings and debit cards",
@@ -2576,7 +2576,7 @@
         },
         {
           "issue": "Chat with Eno",
-          "tip": "Capital One's digital assistant, Eno, answers messages in the app or by text — handy for quick account questions."
+          "tip": "Eno, Capital One's digital assistant, answers messages in the app or by text. It's handy for quick account questions."
         },
         {
           "issue": "Using your card outside the U.S.",
@@ -2747,7 +2747,7 @@
         "contact progressive"
       ],
       "phone": "1-888-671-4405",
-      "phoneNote": "General customer service, open 24/7 — for reporting an accident, filing a claim, policy changes, billing, quotes and roadside assistance. Spanish: 1-833-951-4271. Fraud or identity theft: 1-888-288-0770 (daily 7 AM–10 PM ET). Commercial customer service: 1-888-240-9839.",
+      "phoneNote": "General customer service, open 24/7, for reporting an accident, filing a claim, policy changes, billing, quotes and roadside assistance. Spanish: 1-833-951-4271. Fraud or identity theft: 1-888-288-0770 (daily 7 AM–10 PM ET). Commercial customer service: 1-888-240-9839.",
       "chatUrl": "https://www.progressive.com/contact-us/",
       "chatLabel": "Progressive Contact Us & chat",
       "chatType": "chat",
@@ -2810,7 +2810,7 @@
       "issues": [
         {
           "issue": "Flight changes and cancellations",
-          "tip": "Check the JetBlue app or website first — they often show rebooking options without waiting on hold. Have your confirmation code ready if you call."
+          "tip": "Check the JetBlue app or website first. They often show rebooking options without a wait on hold. Have your confirmation code ready if you call."
         },
         {
           "issue": "JetBlue Travel Credits",
