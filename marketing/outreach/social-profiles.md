@@ -29,6 +29,6 @@ Use the logo at `public/logo.png` as the profile picture and `public/og-image.pn
 
 1. **The research:** "We checked the websites of 61 well-known U.S. companies. 22 of them publish no customer service phone number at all. Here's who they are and what they offer instead: https://www.aitotally.com/research/companies-without-phone-support/"
 2. **Scam safety:** "A real company will never ask you to read out a login code, pay with gift cards, or install remote-access software over the phone. If a 'support agent' asks, hang up. How to spot a fake support line: https://www.aitotally.com/how-it-works/#spot-a-fake"
-3. **Useful tip:** "Flight canceled? Check the airline's app before you join the phone queue. It can often rebook you without an agent. Airline contacts: https://www.aitotally.com/category/airlines/"
+3. **Useful tip:** "Flight canceled? Check the airline's app before you wait on hold. It can often rebook you without an agent. Airline contacts: https://www.aitotally.com/category/airlines/"
 
 Keep the figures in post 1 in line with the research page when you post, since they update as listings change.
