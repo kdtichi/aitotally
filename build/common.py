@@ -151,7 +151,11 @@ def human_date(iso: str) -> str:
 def operator_sentence() -> str:
     """'AI Totally is operated by X.' when an operator is configured, else ''."""
     name = SITE.get("operatorName", "").strip()
-    return "{} is operated by {}.".format(esc(NAME), esc(name)) if name else ""
+    if not name:
+        return ""
+    form = SITE.get("operatorForm", "").strip()
+    verb = "owned and operated by" if name.lower() == NAME.lower() else "operated by"
+    return "{} is {} {}{}.".format(esc(NAME), verb, esc(name), ", " + esc(form) if form else "")
 
 
 def page_updated(path: str) -> str:

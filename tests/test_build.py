@@ -211,6 +211,11 @@ class UsTargetingTests(unittest.TestCase):
 
 
 class OperatorTests(unittest.TestCase):
+    def test_operator_sentence_for_same_name_partnership(self):
+        from unittest import mock
+        with mock.patch.dict(common.SITE, {"operatorName": "Ai Totally", "operatorForm": "a partnership firm"}):
+            self.assertEqual(common.operator_sentence(), "AI Totally is owned and operated by Ai Totally, a partnership firm.")
+
     def test_operator_sentence_blank_when_unset(self):
         from unittest import mock
         with mock.patch.dict(common.SITE, {"operatorName": ""}):
@@ -219,7 +224,7 @@ class OperatorTests(unittest.TestCase):
     def test_operator_sentence_and_schema_when_set(self):
         from unittest import mock
         import schema
-        with mock.patch.dict(common.SITE, {"operatorName": "Example Media LLC", "operatorType": "organization"}):
+        with mock.patch.dict(common.SITE, {"operatorName": "Example Media LLC", "operatorType": "organization", "operatorForm": ""}):
             self.assertEqual(common.operator_sentence(), "AI Totally is operated by Example Media LLC.")
             self.assertEqual(schema.org_node()["legalName"], "Example Media LLC")
         with mock.patch.dict(common.SITE, {"operatorName": "Jane Doe", "operatorType": "person"}):
