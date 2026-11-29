@@ -219,15 +219,9 @@ def scam_box(b: dict) -> str:
     <div>
       <h2>{heading}</h2>
       <p>{note}</p>
-      <ul>
-        <li>Have your account email and any order, booking or policy number in front of you.</li>
-        <li>The links on this page go to {poss} own website &mdash; you can confirm that in your browser&rsquo;s address bar.</li>
-        <li>Seen a different number for {name} in an ad or search result? Assume it&rsquo;s unverified until you find it on {poss} own site.</li>
-        <li>{site} never asks for your personal or payment details.</li>
-        <li>Hit by a support scam? Report it to the Federal Trade Commission at <a href="https://reportfraud.ftc.gov/" rel="noopener" target="_blank">ReportFraud.ftc.gov</a>.</li>
-      </ul>
+      <p class="scam-more">Only trust numbers on {poss} own website or app. <a href="/how-it-works/#spot-a-fake">How to spot a fake support line</a> &middot; Report scams at <a href="https://reportfraud.ftc.gov/" rel="noopener" target="_blank">ReportFraud.ftc.gov</a></p>
     </div>
-  </div>""".format(heading=heading, note=note, name=name, poss=possessive(name), site=esc(NAME))
+  </div>""".format(heading=heading, note=note, poss=possessive(name))
 
 
 def title_and_description(b: dict) -> tuple:
@@ -323,7 +317,7 @@ def render_brand(b: dict, copy_date: str) -> str:
 
   <div class="issues-section">
     <h2 class="label-heading">What people contact {name} about &mdash; and what to try first</h2>
-    <p class="stat-sub" style="margin-bottom:16px;">Practical tips that work for most companies. They aren&rsquo;t {poss} official policy, so check its help pages for the details.</p>
+    <p class="stat-sub" style="margin-bottom:16px;">General tips, not {poss} official policy.</p>
     <div class="faq-list">{issues}</div>
   </div>
 

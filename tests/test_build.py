@@ -226,6 +226,18 @@ class OperatorTests(unittest.TestCase):
             self.assertEqual(schema.org_node()["founder"]["name"], "Jane Doe")
 
 
+class ProfileTests(unittest.TestCase):
+    def test_profiles_render_only_when_set(self):
+        from unittest import mock
+        import layout, schema
+        with mock.patch.dict(common.SITE, {"sameAs": []}):
+            self.assertEqual(layout.profiles_html(), "")
+            self.assertNotIn("sameAs", schema.org_node())
+        with mock.patch.dict(common.SITE, {"sameAs": ["https://www.linkedin.com/company/example", "http://insecure.example"]}):
+            self.assertIn(">LinkedIn<", layout.profiles_html())
+            self.assertEqual(schema.org_node()["sameAs"], ["https://www.linkedin.com/company/example"])
+
+
 class CategorySummaryTests(unittest.TestCase):
     def test_all_with_phone(self):
         import pages

@@ -46,6 +46,20 @@ def _links(items: list, current: str = "") -> str:
     return "".join(out)
 
 
+def profiles_html() -> str:
+    """Footer links to AI Totally's official social profiles, if any are configured."""
+    from urllib.parse import urlparse
+    links = [u for u in SITE.get("sameAs", []) if u.startswith("https://")]
+    if not links:
+        return ""
+    def label(u: str) -> str:
+        host = urlparse(u).netloc.lower().replace("www.", "")
+        return {"x.com": "X", "twitter.com": "X", "linkedin.com": "LinkedIn", "facebook.com": "Facebook",
+                "instagram.com": "Instagram", "reddit.com": "Reddit", "youtube.com": "YouTube", "threads.net": "Threads"}.get(host, host)
+    items = "".join('<li><a href="{}" rel="me noopener" target="_blank">{}</a></li>'.format(esc(u), esc(label(u))) for u in links)
+    return '<ul class="footer-legal-links" aria-label="AI Totally on social media">{}</ul>'.format(items)
+
+
 def logo_html() -> str:
     # Visible text is the accessible name (WCAG "label in name"); " home" is for screen readers.
     return '<a class="logo" href="/">{}<span>.</span><span class="visually-hidden"> home</span></a>'.format(
@@ -122,7 +136,7 @@ def layout(*, title: str, description: str, path: str, body: str, json_ld: str =
     <div class="footer-legal">
       <p>{name} is an independent customer service finder. We have no business relationship with the companies listed here and don&rsquo;t speak for any of them. Company and product names belong to their owners and are used only to say whose contact details a page describes.</p>
       <p>&copy; 2026 {domain}. Every listing shows where its details came from and the date we checked them against the company&rsquo;s own website.</p>
-      <ul class="footer-legal-links">{legal}<li><button type="button" id="fonts-optout-toggle" class="footer-legal-toggle">Turn off Google Fonts</button></li></ul>
+      {profiles}<ul class="footer-legal-links">{legal}<li><button type="button" id="fonts-optout-toggle" class="footer-legal-toggle">Turn off Google Fonts</button></li></ul>
     </div>
   </div>
 </footer>
@@ -139,5 +153,5 @@ def layout(*, title: str, description: str, path: str, body: str, json_ld: str =
         extra_head=extra_head, json_ld=json_ld, css=CSS_INLINE,
         js_search=js_src("search.js"), js_hours=js_src("hours.js"), js_fonts_optout=js_src("fonts-optout.js"),
         js_nav_toggle=js_src("nav-toggle.js"), js_anchors=js_src("anchors.js"), logo=logo_html(), nav=_links(NAV_ITEMS, path),
-        footer_nav=_links(FOOTER_NAV), domain=esc(SITE["domain"]), legal=_links(LEGAL_LINKS), body=body,
+        footer_nav=_links(FOOTER_NAV), profiles=profiles_html(), domain=esc(SITE["domain"]), legal=_links(LEGAL_LINKS), body=body,
     )

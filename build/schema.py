@@ -11,6 +11,9 @@ WEBSITE_ID = BASE_URL + "/#website"
 
 def org_node() -> dict:
     node = _org_base()
+    profiles = [u for u in SITE.get("sameAs", []) if u.startswith("https://")]
+    if profiles:
+        node["sameAs"] = profiles
     name = SITE.get("operatorName", "").strip()
     if name and SITE.get("operatorType") == "person":
         node["founder"] = {"@type": "Person", "name": name}

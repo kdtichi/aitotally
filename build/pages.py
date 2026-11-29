@@ -267,13 +267,15 @@ def render_how_it_works() -> str:
 <p>Each company page shows the date we last verified it. That date only changes when we actually recheck the source.</p>
 <h2>4. We stay out of the way</h2>
 <p>We don&rsquo;t collect account numbers, passwords or payment details. You contact the company directly.</p>
-<h2>How to spot a fake support line</h2>
+<h2 id="spot-a-fake">How to spot a fake support line</h2>
 <p>Customer service is one of the most copied corners of the internet. A few quick checks before you trust a number:</p>
 <ul>
   <li><strong>Look at the web address, not the logo.</strong> Anyone can copy a design. The domain tells you who really runs the page.</li>
   <li><strong>Be careful with numbers you only see in ads.</strong> Paid search results are a common way fake support lines get to the top.</li>
   <li><strong>Real support never asks for</strong> your password, one-time codes, gift cards, wire transfers or remote access to your computer.</li>
   <li><strong>If in doubt, type the address yourself.</strong> Go to the company&rsquo;s website directly rather than clicking a link.</li>
+  <li><strong>{name} never asks for your details.</strong> We don&rsquo;t take account numbers, passwords or payment details, by phone, chat or email.</li>
+  <li><strong>Report scams.</strong> If you&rsquo;ve been targeted by a fake support line in the U.S., report it to the Federal Trade Commission at <a href="https://reportfraud.ftc.gov/" rel="noopener" target="_blank">ReportFraud.ftc.gov</a>.</li>
 </ul>
 <p>Still have questions? Try the <a href="/faq/">FAQ</a>, or read the full <a href="/editorial-policy/">editorial policy</a>.</p>
 """.format(name=esc(NAME))
